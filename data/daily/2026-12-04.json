@@ -1,0 +1,1135 @@
+{
+ "date": "2026-12-04",
+ "products": {
+  "leica-m11-p": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m11": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m10-r": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m10": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m10-p": {
+   "median": 3834.09,
+   "mean": 4410.54,
+   "min": 3729.0,
+   "max": 6244.98,
+   "q1": 3729.0,
+   "q3": 5092.07,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-m10-monochrom": {
+   "median": 7119.53,
+   "mean": 7098.5,
+   "min": 5729.0,
+   "max": 8425.94,
+   "q1": 6079.0,
+   "q3": 8118.01,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-m-typ-240": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m-p-typ-240": {
+   "median": 4324.01,
+   "mean": 4324.01,
+   "min": 4324.01,
+   "max": 4324.01,
+   "q1": 4324.01,
+   "q3": 4324.01,
+   "count": 1,
+   "count_filtered": 1
+  },
+  "leica-m9": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m8-2": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m8": {
+   "median": 1956.0,
+   "mean": 1970.7,
+   "min": 1954.0,
+   "max": 2005.89,
+   "q1": 1955.0,
+   "q3": 2004.94,
+   "count": 8,
+   "count_filtered": 7
+  },
+  "leica-m-monochrom-typ-246": {
+   "median": 4556.41,
+   "mean": 4565.16,
+   "min": 3658.32,
+   "max": 5606.94,
+   "q1": 4123.88,
+   "q3": 5015.18,
+   "count": 9,
+   "count_filtered": 9
+  },
+  "leica-m11-monochrom": {
+   "median": 9976.21,
+   "mean": 10011.54,
+   "min": 8999.99,
+   "max": 11889.5,
+   "q1": 9249.0,
+   "q3": 10376.19,
+   "count": 8,
+   "count_filtered": 8
+  },
+  "leica-m-edition-60": {
+   "median": 15173.2,
+   "mean": 15400.5,
+   "min": 13005.6,
+   "max": 18250.0,
+   "q1": 13141.08,
+   "q3": 17659.92,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-q3-43": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-q3": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-q2": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-q2-monochrom": {
+   "median": 5366.36,
+   "mean": 5281.17,
+   "min": 4831.46,
+   "max": 5931.71,
+   "q1": 4881.18,
+   "q3": 5573.65,
+   "count": 7,
+   "count_filtered": 7
+  },
+  "leica-q-p": {
+   "median": 3326.18,
+   "mean": 3276.72,
+   "min": 2781.0,
+   "max": 3996.11,
+   "q1": 2862.86,
+   "q3": 3603.64,
+   "count": 7,
+   "count_filtered": 7
+  },
+  "leica-q": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-d-lux-8": {
+   "median": 1993.02,
+   "mean": 1957.76,
+   "min": 1569.0,
+   "max": 2199.12,
+   "q1": 1839.99,
+   "q3": 2093.81,
+   "count": 23,
+   "count_filtered": 23
+  },
+  "leica-d-lux-7": {
+   "median": 1406.56,
+   "mean": 1362.43,
+   "min": 983.78,
+   "max": 1569.99,
+   "q1": 1220.64,
+   "q3": 1498.99,
+   "count": 23,
+   "count_filtered": 23
+  },
+  "leica-d-lux-typ-109": {
+   "median": 651.99,
+   "mean": 708.89,
+   "min": 488.0,
+   "max": 1049.89,
+   "q1": 603.0,
+   "q3": 822.5,
+   "count": 31,
+   "count_filtered": 31
+  },
+  "leica-c-lux": {
+   "median": 1143.06,
+   "mean": 1093.4,
+   "min": 900.0,
+   "max": 1180.0,
+   "q1": 1029.91,
+   "q3": 1159.0,
+   "count": 15,
+   "count_filtered": 14
+  },
+  "leica-v-lux-5": {
+   "median": 1125.13,
+   "mean": 1142.95,
+   "min": 909.5,
+   "max": 1380.28,
+   "q1": 1002.78,
+   "q3": 1239.31,
+   "count": 10,
+   "count_filtered": 10
+  },
+  "leica-x-vario": {
+   "median": 1340.87,
+   "mean": 1369.98,
+   "min": 1049.99,
+   "max": 1864.89,
+   "q1": 1260.77,
+   "q3": 1536.19,
+   "count": 20,
+   "count_filtered": 20
+  },
+  "leica-x2": {
+   "median": 964.99,
+   "mean": 1006.63,
+   "min": 893.97,
+   "max": 1218.02,
+   "q1": 948.25,
+   "q3": 1060.0,
+   "count": 26,
+   "count_filtered": 22
+  },
+  "leica-sl3": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-sl2": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-sl2-s": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-sl-typ-601": {
+   "median": 2177.89,
+   "mean": 2001.49,
+   "min": 1321.15,
+   "max": 2329.05,
+   "q1": 1723.53,
+   "q3": 2279.46,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-cl": {
+   "median": 2751.14,
+   "mean": 2632.28,
+   "min": 2305.72,
+   "max": 2839.99,
+   "q1": 2305.72,
+   "q3": 2839.99,
+   "count": 3,
+   "count_filtered": 3
+  },
+  "leica-tl2": {
+   "median": 2009.98,
+   "mean": 2009.98,
+   "min": 1804.74,
+   "max": 2215.22,
+   "q1": 1804.74,
+   "q3": 2215.22,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "leica-t-typ-701": {
+   "median": 946.95,
+   "mean": 946.95,
+   "min": 946.95,
+   "max": 946.95,
+   "q1": 946.95,
+   "q3": 946.95,
+   "count": 1,
+   "count_filtered": 1
+  },
+  "leica-i-model-a": {
+   "median": 2594.78,
+   "mean": 2614.07,
+   "min": 2239.98,
+   "max": 3026.74,
+   "q1": 2374.99,
+   "q3": 2853.15,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-ii": {
+   "median": 699.99,
+   "mean": 713.76,
+   "min": 657.45,
+   "max": 799.0,
+   "q1": 660.41,
+   "q3": 774.0,
+   "count": 5,
+   "count_filtered": 5
+  },
+  "leica-standard": {
+   "median": 889.61,
+   "mean": 850.68,
+   "min": 499.99,
+   "max": 1126.07,
+   "q1": 682.78,
+   "q3": 1010.93,
+   "count": 9,
+   "count_filtered": 9
+  },
+  "leica-iii": {
+   "median": 993.22,
+   "mean": 1072.33,
+   "min": 690.77,
+   "max": 1636.22,
+   "q1": 981.01,
+   "q3": 1288.68,
+   "count": 19,
+   "count_filtered": 18
+  },
+  "leica-iiia": {
+   "median": 1393.08,
+   "mean": 1393.08,
+   "min": 787.61,
+   "max": 1998.55,
+   "q1": 787.61,
+   "q3": 1998.55,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "leica-iiib": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-iiic": {
+   "median": 1294.14,
+   "mean": 1305.75,
+   "min": 744.83,
+   "max": 2120.81,
+   "q1": 857.41,
+   "q3": 1759.9,
+   "count": 5,
+   "count_filtered": 5
+  },
+  "leica-iiif": {
+   "median": 1048.92,
+   "mean": 1108.56,
+   "min": 874.47,
+   "max": 1623.53,
+   "q1": 933.99,
+   "q3": 1249.99,
+   "count": 12,
+   "count_filtered": 12
+  },
+  "leica-iiig": {
+   "median": 1900.0,
+   "mean": 1979.31,
+   "min": 1890.0,
+   "max": 2147.92,
+   "q1": 1890.0,
+   "q3": 2147.92,
+   "count": 3,
+   "count_filtered": 3
+  },
+  "leica-m3": {
+   "median": 1884.73,
+   "mean": 1908.44,
+   "min": 1082.31,
+   "max": 2674.0,
+   "q1": 1664.0,
+   "q3": 2205.0,
+   "count": 83,
+   "count_filtered": 83
+  },
+  "leica-m2": {
+   "median": 2024.0,
+   "mean": 2034.01,
+   "min": 1519.99,
+   "max": 2564.0,
+   "q1": 1764.0,
+   "q3": 2276.12,
+   "count": 23,
+   "count_filtered": 23
+  },
+  "leica-m4": {
+   "median": 3031.99,
+   "mean": 2908.64,
+   "min": 2144.98,
+   "max": 3637.5,
+   "q1": 2389.09,
+   "q3": 3349.98,
+   "count": 10,
+   "count_filtered": 10
+  },
+  "leica-m5": {
+   "median": 1629.0,
+   "mean": 1743.95,
+   "min": 1099.99,
+   "max": 2500.0,
+   "q1": 1359.99,
+   "q3": 2177.09,
+   "count": 25,
+   "count_filtered": 25
+  },
+  "leica-cl-film": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-m4-2": {
+   "median": 2529.99,
+   "mean": 2313.33,
+   "min": 1749.99,
+   "max": 2660.0,
+   "q1": 1749.99,
+   "q3": 2660.0,
+   "count": 3,
+   "count_filtered": 3
+  },
+  "leica-m4-p": {
+   "median": 2855.0,
+   "mean": 2864.16,
+   "min": 2660.0,
+   "max": 3044.98,
+   "q1": 2660.0,
+   "q3": 3039.98,
+   "count": 7,
+   "count_filtered": 6
+  },
+  "leica-m6": {
+   "median": 2995.0,
+   "mean": 2995.0,
+   "min": 2990.0,
+   "max": 3000.0,
+   "q1": 2990.0,
+   "q3": 3000.0,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "leica-m6-ttl": {
+   "median": 4037.48,
+   "mean": 4044.61,
+   "min": 2639.99,
+   "max": 5324.66,
+   "q1": 3399.49,
+   "q3": 4748.99,
+   "count": 36,
+   "count_filtered": 36
+  },
+  "leica-m7": {
+   "median": 4101.44,
+   "mean": 4101.44,
+   "min": 4101.44,
+   "max": 4101.44,
+   "q1": 4101.44,
+   "q3": 4101.44,
+   "count": 1,
+   "count_filtered": 1
+  },
+  "leica-mp": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-mp-hammertone": {
+   "median": 15900.0,
+   "mean": 15900.0,
+   "min": 15900.0,
+   "max": 15900.0,
+   "q1": 15900.0,
+   "q3": 15900.0,
+   "count": 1,
+   "count_filtered": 1
+  },
+  "leica-m-a": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leicaflex": {
+   "median": 398.59,
+   "mean": 398.59,
+   "min": 398.5,
+   "max": 398.67,
+   "q1": 398.5,
+   "q3": 398.67,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "leicaflex-sl": {
+   "median": 481.54,
+   "mean": 483.69,
+   "min": 369.99,
+   "max": 579.11,
+   "q1": 429.99,
+   "q3": 579.11,
+   "count": 7,
+   "count_filtered": 6
+  },
+  "leicaflex-sl2": {
+   "median": 784.98,
+   "mean": 849.51,
+   "min": 689.98,
+   "max": 1148.71,
+   "q1": 692.9,
+   "q3": 1130.0,
+   "count": 7,
+   "count_filtered": 7
+  },
+  "leica-r3": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-r4": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-r5": {
+   "median": 415.75,
+   "mean": 446.69,
+   "min": 356.99,
+   "max": 562.49,
+   "q1": 389.18,
+   "q3": 497.69,
+   "count": 13,
+   "count_filtered": 13
+  },
+  "leica-r6": {
+   "median": 758.93,
+   "mean": 770.3,
+   "min": 659.9,
+   "max": 951.0,
+   "q1": 671.3,
+   "q3": 875.0,
+   "count": 5,
+   "count_filtered": 5
+  },
+  "leica-r6-2": {
+   "median": 978.99,
+   "mean": 1095.54,
+   "min": 759.98,
+   "max": 1739.98,
+   "q1": 849.99,
+   "q3": 1239.98,
+   "count": 7,
+   "count_filtered": 7
+  },
+  "leica-r7": {
+   "median": 636.7,
+   "mean": 645.78,
+   "min": 359.99,
+   "max": 1019.35,
+   "q1": 485.0,
+   "q3": 738.98,
+   "count": 18,
+   "count_filtered": 18
+  },
+  "leica-r8": {
+   "median": 874.02,
+   "mean": 886.56,
+   "min": 749.99,
+   "max": 1127.15,
+   "q1": 809.98,
+   "q3": 940.74,
+   "count": 14,
+   "count_filtered": 14
+  },
+  "leica-r9": {
+   "median": 1690.12,
+   "mean": 1693.62,
+   "min": 1440.25,
+   "max": 1954.0,
+   "q1": 1440.25,
+   "q3": 1946.99,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "leica-minilux": {
+   "median": 1699.98,
+   "mean": 1700.24,
+   "min": 1279.99,
+   "max": 2544.99,
+   "q1": 1385.0,
+   "q3": 1960.59,
+   "count": 29,
+   "count_filtered": 29
+  },
+  "leica-minilux-zoom": {
+   "median": 1000.31,
+   "mean": 1009.68,
+   "min": 758.06,
+   "max": 1284.0,
+   "q1": 934.5,
+   "q3": 1092.91,
+   "count": 40,
+   "count_filtered": 38
+  },
+  "leica-cm": {
+   "median": 1448.71,
+   "mean": 1466.94,
+   "min": 949.0,
+   "max": 2154.9,
+   "q1": 1126.07,
+   "q3": 1773.49,
+   "count": 25,
+   "count_filtered": 25
+  },
+  "elmarit-m-28-f28-asph": {
+   "median": 2228.99,
+   "mean": 2173.32,
+   "min": 1799.0,
+   "max": 2529.0,
+   "q1": 1899.99,
+   "q3": 2452.11,
+   "count": 11,
+   "count_filtered": 11
+  },
+  "summaron-m-28-f56": {
+   "median": 2344.59,
+   "mean": 2362.01,
+   "min": 1769.99,
+   "max": 2687.62,
+   "q1": 2184.49,
+   "q3": 2639.53,
+   "count": 9,
+   "count_filtered": 9
+  },
+  "summicron-m-28-f2-asph": {
+   "median": 2884.17,
+   "mean": 2854.87,
+   "min": 2630.0,
+   "max": 3144.87,
+   "q1": 2710.8,
+   "q3": 2937.07,
+   "count": 8,
+   "count_filtered": 8
+  },
+  "summicron-m-35-f2-asph": {
+   "median": 2623.75,
+   "mean": 2632.31,
+   "min": 1982.17,
+   "max": 3185.46,
+   "q1": 2442.1,
+   "q3": 2899.99,
+   "count": 51,
+   "count_filtered": 51
+  },
+  "summaron-m-35-f28": {
+   "median": 1514.5,
+   "mean": 1395.46,
+   "min": 925.33,
+   "max": 1766.37,
+   "q1": 1125.0,
+   "q3": 1596.5,
+   "count": 8,
+   "count_filtered": 8
+  },
+  "summicron-m-35-f2-pre-asph": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "summilux-m-35-f14-fle": {
+   "median": 4277.0,
+   "mean": 4060.45,
+   "min": 3080.0,
+   "max": 4799.0,
+   "q1": 3529.0,
+   "q3": 4658.96,
+   "count": 14,
+   "count_filtered": 14
+  },
+  "summilux-m-35-f14-pre-asph": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "elmar-m-50-f28": {
+   "median": 879.0,
+   "mean": 860.37,
+   "min": 514.99,
+   "max": 1249.99,
+   "q1": 699.99,
+   "q3": 1029.99,
+   "count": 42,
+   "count_filtered": 42
+  },
+  "summicron-m-50-f2": {
+   "median": 1657.79,
+   "mean": 1709.84,
+   "min": 1225.29,
+   "max": 2399.79,
+   "q1": 1445.79,
+   "q3": 1931.57,
+   "count": 154,
+   "count_filtered": 154
+  },
+  "summicron-m-50-f2-rigid": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "summicron-m-50-f2-dual-range": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "summilux-m-50-f14-asph": {
+   "median": 3298.24,
+   "mean": 3390.74,
+   "min": 2680.0,
+   "max": 4324.01,
+   "q1": 2999.99,
+   "q3": 3870.0,
+   "count": 46,
+   "count_filtered": 46
+  },
+  "summilux-m-50-f14-pre-asph": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "noctilux-m-50-f1": {
+   "median": 5858.24,
+   "mean": 6203.95,
+   "min": 4551.96,
+   "max": 8562.02,
+   "q1": 5623.05,
+   "q3": 6849.99,
+   "count": 9,
+   "count_filtered": 9
+  },
+  "noctilux-m-50-f095-asph": {
+   "median": 9157.18,
+   "mean": 9076.47,
+   "min": 7089.0,
+   "max": 11793.82,
+   "q1": 7734.5,
+   "q3": 10179.07,
+   "count": 13,
+   "count_filtered": 13
+  },
+  "apo-summicron-m-50-f2-asph": {
+   "median": 6478.92,
+   "mean": 6342.55,
+   "min": 5349.0,
+   "max": 7906.03,
+   "q1": 5745.1,
+   "q3": 6749.2,
+   "count": 24,
+   "count_filtered": 22
+  },
+  "apo-summicron-m-90-f2-asph": {
+   "median": 3174.5,
+   "mean": 3119.96,
+   "min": 2249.99,
+   "max": 4300.0,
+   "q1": 2546.89,
+   "q3": 3510.1,
+   "count": 36,
+   "count_filtered": 36
+  },
+  "elmarit-m-90-f28": {
+   "median": 899.99,
+   "mean": 886.83,
+   "min": 500.0,
+   "max": 1270.0,
+   "q1": 754.4,
+   "q3": 1028.53,
+   "count": 64,
+   "count_filtered": 64
+  },
+  "tele-elmarit-m-90-f28": {
+   "median": 763.47,
+   "mean": 781.61,
+   "min": 479.99,
+   "max": 1099.0,
+   "q1": 650.11,
+   "q3": 912.88,
+   "count": 23,
+   "count_filtered": 23
+  },
+  "elmarit-r-28-f28": {
+   "median": 739.0,
+   "mean": 702.86,
+   "min": 454.51,
+   "max": 868.2,
+   "q1": 539.74,
+   "q3": 835.3,
+   "count": 17,
+   "count_filtered": 17
+  },
+  "summicron-r-35-f2": {
+   "median": 1311.4,
+   "mean": 1295.88,
+   "min": 742.4,
+   "max": 1994.19,
+   "q1": 1071.88,
+   "q3": 1534.47,
+   "count": 31,
+   "count_filtered": 31
+  },
+  "summicron-r-50-f2": {
+   "median": 538.76,
+   "mean": 571.9,
+   "min": 319.99,
+   "max": 920.15,
+   "q1": 459.99,
+   "q3": 681.35,
+   "count": 111,
+   "count_filtered": 110
+  },
+  "summilux-r-50-f14": {
+   "median": 1289.61,
+   "mean": 1242.38,
+   "min": 780.0,
+   "max": 1559.0,
+   "q1": 1099.0,
+   "q3": 1412.76,
+   "count": 30,
+   "count_filtered": 30
+  },
+  "macro-elmarit-r-60-f28": {
+   "median": 544.49,
+   "mean": 625.97,
+   "min": 439.99,
+   "max": 969.0,
+   "q1": 497.96,
+   "q3": 772.32,
+   "count": 26,
+   "count_filtered": 26
+  },
+  "elmarit-r-90-f28": {
+   "median": 421.35,
+   "mean": 444.35,
+   "min": 299.99,
+   "max": 672.92,
+   "q1": 364.99,
+   "q3": 526.99,
+   "count": 25,
+   "count_filtered": 25
+  },
+  "apo-summicron-r-90-f2": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "elmarit-r-135-f28": {
+   "median": 401.6,
+   "mean": 405.37,
+   "min": 280.02,
+   "max": 599.99,
+   "q1": 351.36,
+   "q3": 458.48,
+   "count": 40,
+   "count_filtered": 38
+  },
+  "vario-elmarit-sl-24-70-f28-asph": {
+   "median": 2706.05,
+   "mean": 2827.09,
+   "min": 2542.25,
+   "max": 3354.0,
+   "q1": 2590.62,
+   "q3": 3063.55,
+   "count": 4,
+   "count_filtered": 4
+  },
+  "vario-elmarit-sl-24-90-f28-4-asph": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "vario-elmarit-sl-90-280-f28-4": {
+   "median": 3979.0,
+   "mean": 3979.0,
+   "min": 3979.0,
+   "max": 3979.0,
+   "q1": 3979.0,
+   "q3": 3979.0,
+   "count": 1,
+   "count_filtered": 1
+  },
+  "apo-summicron-sl-35-f2-asph": {
+   "median": 3199.49,
+   "mean": 3199.49,
+   "min": 3199.0,
+   "max": 3199.99,
+   "q1": 3199.0,
+   "q3": 3199.99,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "apo-summicron-sl-50-f2-asph": {
+   "median": 3457.32,
+   "mean": 3530.81,
+   "min": 2959.0,
+   "max": 4099.59,
+   "q1": 2999.99,
+   "q3": 4049.41,
+   "count": 7,
+   "count_filtered": 7
+  },
+  "apo-summicron-sl-75-f2-asph": {
+   "median": 2849.0,
+   "mean": 2849.0,
+   "min": 2699.0,
+   "max": 2999.0,
+   "q1": 2699.0,
+   "q3": 2999.0,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "apo-summicron-sl-90-f2-asph": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-visoflex-2": {
+   "median": 799.0,
+   "mean": 805.17,
+   "min": 709.0,
+   "max": 899.99,
+   "q1": 734.1,
+   "q3": 887.09,
+   "count": 13,
+   "count_filtered": 13
+  },
+  "leica-evf-2": {
+   "median": 337.0,
+   "mean": 329.27,
+   "min": 220.0,
+   "max": 435.0,
+   "q1": 299.99,
+   "q3": 360.0,
+   "count": 23,
+   "count_filtered": 23
+  },
+  "leica-universal-wide-angle-viewfinder": {
+   "median": 981.34,
+   "mean": 981.34,
+   "min": 934.98,
+   "max": 1027.7,
+   "q1": 934.98,
+   "q3": 1027.7,
+   "count": 2,
+   "count_filtered": 2
+  },
+  "leica-winder-m": {
+   "median": 249.27,
+   "mean": 328.57,
+   "min": 170.17,
+   "max": 555.37,
+   "q1": 214.79,
+   "q3": 475.79,
+   "count": 19,
+   "count_filtered": 19
+  },
+  "leica-leicavit-m": {
+   "median": 1396.91,
+   "mean": 1355.2,
+   "min": 965.0,
+   "max": 1775.0,
+   "q1": 1208.84,
+   "q3": 1482.01,
+   "count": 20,
+   "count_filtered": 20
+  },
+  "leica-m11-handgrip": {
+   "median": 309.98,
+   "mean": 289.91,
+   "min": 199.0,
+   "max": 349.99,
+   "q1": 239.98,
+   "q3": 323.1,
+   "count": 11,
+   "count_filtered": 11
+  },
+  "leica-sf-40": {
+   "median": null,
+   "mean": null,
+   "min": null,
+   "max": null,
+   "q1": null,
+   "q3": null,
+   "count": 0,
+   "count_filtered": 0
+  },
+  "leica-sf-60": {
+   "median": 614.28,
+   "mean": 597.85,
+   "min": 358.67,
+   "max": 752.47,
+   "q1": 543.52,
+   "q3": 678.03,
+   "count": 8,
+   "count_filtered": 8
+  }
+ }
+}
