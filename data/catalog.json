@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "categories": [
   {
    "id": "digital-bodies",
@@ -96,14 +96,14 @@
      "name_en": "Leica M10-P",
      "subcategory": "m-digital",
      "release_year": 2018,
-     "median": 3736.79,
-     "mean": 4375.4,
+     "median": 3744.58,
+     "mean": 4680.12,
      "min": 3729.0,
      "max": 6299.0,
      "q1": 3729.0,
-     "q3": 5021.79,
-     "count": 4,
-     "count_filtered": 4,
+     "q3": 6099.0,
+     "count": 5,
+     "count_filtered": 5,
      "samples": [
       {
        "title": "Leica Q2 19050 Black Digital Compact Camera boxed #24050",
@@ -130,6 +130,14 @@
        "url": "https://www.ebay.com/itm/407305549936?_skw=Leica+M10-P&hash=item5ed54d7870:g:oYsAAeSwjv5q2Gv3"
       },
       {
+       "title": "Leica M10-P Digital Rangefinder Camera Black Chrome 20021 *EX+ in Box*",
+       "price": 5899.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/CjsAAeSw3YZrJOV5/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/860243702548?_skw=Leica+M10-P&hash=itemc84a853314:g:CjsAAeSw3YZrJOV5"
+      },
+      {
        "title": "Leica M10-P 20022 Silver Digital Rangefinder Camera #88937",
        "price": 6299.0,
        "currency": "USD",
@@ -145,12 +153,12 @@
      "name_en": "Leica M10 Monochrom",
      "subcategory": "m-digital",
      "release_year": 2020,
-     "median": 7573.43,
-     "mean": 7306.1,
+     "median": 7593.16,
+     "mean": 7362.56,
      "min": 5729.0,
-     "max": 8373.79,
+     "max": 8457.24,
      "q1": 6429.0,
-     "q3": 8157.96,
+     "q3": 8373.79,
      "count": 6,
      "count_filtered": 6,
      "samples": [
@@ -164,23 +172,15 @@
       },
       {
        "title": "Leica M10 Monochrom with Genuine Leica Thumb Rest",
-       "price": 7139.88,
+       "price": 7000.45,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/rNMAAeSwVodrFI3r/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/801007903260?_skw=Leica+M10+Monochrom&hash=itemba7fcaa21c:g:rNMAAeSwVodrFI3r"
       },
       {
-       "title": "Leica M10 Monochrom Complete Accessories",
-       "price": 8006.98,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/SaMAAeSwbIdrHx6T/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/840218506277?_skw=Leica+M10+Monochrom&hash=itemc3a0ecf425:g:SaMAAeSwbIdrHx6T"
-      },
-      {
        "title": "Leica M10 MONOCHROM Monochrome Excellent Condition",
-       "price": 8157.96,
+       "price": 8185.87,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/fgAAAeSwoxhqi~1q/s-l1200.jpg",
@@ -191,8 +191,16 @@
        "price": 8373.79,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/EpQAAeSw8ItrJIud/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/307039473614?_skw=Leica+M10+Monochrom&hash=item477cfa8fce:g:EpQAAeSw8ItrJIud"
+       "image": "https://i.ebayimg.com/images/g/3YMAAeSwC-drJeD8/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/307039473614?_skw=Leica+M10+Monochrom&hash=item477cfa8fce:g:3YMAAeSwC-drJeD8"
+      },
+      {
+       "title": "Leica M10 Monochrom Complete Accessories",
+       "price": 8457.24,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/SaMAAeSwbIdrHx6T/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/840218506277?_skw=Leica+M10+Monochrom&hash=itemc3a0ecf425:g:SaMAAeSwbIdrHx6T"
       }
      ]
     },
@@ -267,8 +275,8 @@
      "subcategory": "m-digital",
      "release_year": 2006,
      "median": 1955.0,
-     "mean": 1959.7,
-     "min": 1928.88,
+     "mean": 1962.33,
+     "min": 1947.3,
      "max": 2003.99,
      "q1": 1954.5,
      "q3": 1984.49,
@@ -323,18 +331,18 @@
      "name_en": "Leica M Monochrom (Typ 246)",
      "subcategory": "m-digital",
      "release_year": 2015,
-     "median": 4743.19,
-     "mean": 4790.98,
+     "median": 4759.42,
+     "mean": 4804.23,
      "min": 4310.0,
-     "max": 5350.08,
-     "q1": 4483.67,
+     "max": 5368.39,
+     "q1": 4515.83,
      "q3": 5288.0,
      "count": 7,
      "count_filtered": 7,
      "samples": [
       {
        "title": "Leica M Monochrom Typ 246 Digital Rangefinder Camera 10930, M Mount",
-       "price": 4483.67,
+       "price": 4526.5,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/hGQAAeSwf1FqPf72/s-l1600.jpg",
@@ -342,7 +350,7 @@
       },
       {
        "title": "Final Price Leica M Monochrom Typ 246",
-       "price": 4500.44,
+       "price": 4515.83,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/9zAAAeSwe9dqt9~l/s-l1200.jpg",
@@ -350,7 +358,7 @@
       },
       {
        "title": "Leica M Monochrom Typ 246 Camera Body",
-       "price": 4743.19,
+       "price": 4759.42,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/dbkAAeSwpfhqi~yf/s-l1200.jpg",
@@ -361,8 +369,8 @@
        "price": 4861.49,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/JsYAAeSw5PNrJIuV/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/307021253042?_skw=Leica+M+Monochrom+typ+246&hash=item477be489b2:g:JsYAAeSw5PNrJIuV"
+       "image": "https://i.ebayimg.com/images/g/ctQAAeSw7qtrJeDy/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/307021253042?_skw=Leica+M+Monochrom+typ+246&hash=item477be489b2:g:ctQAAeSw7qtrJeDy"
       },
       {
        "title": "Leica M Monochrom Typ 246 Full Frame Digital Rangefinder Camera Body Only, Used",
@@ -381,11 +389,11 @@
      "subcategory": "m-digital",
      "release_year": 2023,
      "median": 10061.65,
-     "mean": 10002.57,
+     "mean": 10008.53,
      "min": 8999.99,
      "max": 11295.17,
      "q1": 9149.0,
-     "q3": 10447.96,
+     "q3": 10483.71,
      "count": 6,
      "count_filtered": 6,
      "samples": [
@@ -407,7 +415,7 @@
       },
       {
        "title": "LEICA M11 Monochrom Version JP with Box",
-       "price": 10447.96,
+       "price": 10483.71,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/U3gAAeSws-pq2wSH/s-l960.jpg",
@@ -442,18 +450,18 @@
      "rarity_sort": 30,
      "rarity_price_hint": "12,000–20,000+",
      "rarity_note": "렌즈 세트와 풀박스 여부에 크게 좌우됩니다.",
-     "median": 14932.4,
-     "mean": 15228.5,
-     "min": 12799.2,
+     "median": 15013.6,
+     "mean": 15286.5,
+     "min": 12868.8,
      "max": 18250.0,
-     "q1": 12932.53,
-     "q3": 17524.47,
+     "q1": 13002.85,
+     "q3": 17570.15,
      "count": 4,
      "count_filtered": 4,
      "samples": [
       {
        "title": "LEICA M EDITION \"LEICA 60\" ZERO SERIES + BOX 10779 #5512",
-       "price": 16798.95,
+       "price": 16890.3,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/Ex4AAeSwJD9q-Dbs/s-l1600.jpg",
@@ -468,16 +476,16 @@
        "url": "https://www.ebay.com/itm/136612109703?_skw=Leica+M+Edition+60+-manual+-book+-brochure+-summilux&hash=item1fceb75d87:g:Kd8AAeSwRSVq-Dbw"
       },
       {
-       "title": "Leica M60 Edition + M 35 mm 1.4 137/600 10779 Photo-Görlitz purchase + sale",
-       "price": 12799.2,
+       "title": "Leica M60 Edition + M 35mm 1.4 137/600 10779 FOTO-GÖRLITZ ANKAUF+VERKAUF",
+       "price": 12868.8,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/GN0AAOSwk1Bn2Alj/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/257788685270?_skw=Leica+M+Edition+60+-manual+-book+-brochure+-summilux&hash=item3c05672bd6:g:GN0AAOSwk1Bn2Alj"
       },
       {
-       "title": "Leica M60 Edition + M 35 mm 1.4 51/600 10779 MINT PHOTO-GÖRLITZ PURCHASE",
-       "price": 13065.85,
+       "title": "Leica M60 Edition + M 35mm 1.4 51/600 10779 NEUWERTIG FOTO-GÖRLITZ ANKAUF",
+       "price": 13136.9,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/rJIAAOSwxVNnikdX/s-l1600.jpg",
@@ -539,14 +547,14 @@
      "name_en": "Leica Q2 Monochrom",
      "subcategory": "fixed-lens",
      "release_year": 2020,
-     "median": 5366.36,
-     "mean": 5333.53,
-     "min": 4785.15,
+     "median": 5365.75,
+     "mean": 5336.24,
+     "min": 4797.15,
      "max": 5931.71,
      "q1": 4831.46,
-     "q3": 5706.12,
-     "count": 7,
-     "count_filtered": 7,
+     "q3": 5725.65,
+     "count": 6,
+     "count_filtered": 6,
      "samples": [
       {
        "title": "Leica Q2 Monochrom 19055 47MP Full Frame Black and White Camera from Japan D1028",
@@ -558,19 +566,11 @@
       },
       {
        "title": "Leica Q2 Monochrome Camera Used",
-       "price": 5140.26,
+       "price": 5157.85,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/c6AAAeSww9VquCMD/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/188833796198?_skw=Leica+Q2+Monochrom+camera&hash=item2bf75f1066:g:c6AAAeSww9VquCMD"
-      },
-      {
-       "title": "Leica Q2 Monochrom 47.3MP Full Frame Digital Camera 28mm F1.7 from Japan D1125",
-       "price": 5366.36,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/fK8AAeSwi01rBvP1/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/940122308711?_skw=Leica+Q2+Monochrom+camera&hash=itemdae3a80067:g:fK8AAeSwi01rBvP1"
       },
       {
        "title": "Leica Q2 Monochrom Full Frame 47.3MP Digital Camera 28mm F/1.7 Black M1020",
@@ -582,11 +582,19 @@
       },
       {
        "title": "Leica Compact Digital Camera Q2 Monochrome Black 216 with Box",
-       "price": 5706.12,
+       "price": 5725.65,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/UNsAAeSwLetrCbXj/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/198703177534?_skw=Leica+Q2+Monochrom+camera&hash=item2e43a1df3e:g:UNsAAeSwLetrCbXj"
+      },
+      {
+       "title": "Leica Q2 Monochrom 47.3MP Full Frame Digital Compact Camera  from Japan N0922",
+       "price": 5931.71,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/PmYAAeSwFfJqsi28/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/287601330606?_skw=Leica+Q2+Monochrom+camera&hash=item42f66009ae:g:PmYAAeSwFfJqsi28"
       }
      ]
     },
@@ -596,18 +604,18 @@
      "name_en": "Leica Q-P",
      "subcategory": "fixed-lens",
      "release_year": 2018,
-     "median": 2870.33,
-     "mean": 3074.44,
-     "min": 2806.54,
-     "max": 3546.45,
-     "q1": 2806.54,
-     "q3": 3546.45,
+     "median": 2877.53,
+     "mean": 3085.61,
+     "min": 2813.58,
+     "max": 3565.73,
+     "q1": 2813.58,
+     "q3": 3565.73,
      "count": 3,
      "count_filtered": 3,
      "samples": [
       {
        "title": "Leica Q-P 24.2MP Digital Camera - Stealth Matte Black",
-       "price": 2806.54,
+       "price": 2813.58,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/Te8AAeSwCxdqrQUM/s-l1600.jpg",
@@ -615,7 +623,7 @@
       },
       {
        "title": "Leica Q-P 24.2MP Digital Camera - Stealth Matte Black",
-       "price": 2870.33,
+       "price": 2877.53,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/28sAAeSwhN5qS7qy/s-l1600.jpg",
@@ -623,7 +631,7 @@
       },
       {
        "title": "Leica Q-P 28MM f1 - Special Edition",
-       "price": 3546.45,
+       "price": 3565.73,
        "currency": "USD",
        "condition": "Usato",
        "image": "https://i.ebayimg.com/images/g/6ooAAOSwuipnI8yj/s-l1600.jpg",
@@ -653,18 +661,18 @@
      "name_en": "Leica D-Lux 8",
      "subcategory": "fixed-lens",
      "release_year": 2024,
-     "median": 2055.26,
-     "mean": 1998.44,
+     "median": 2062.3,
+     "mean": 1997.43,
      "min": 1569.0,
      "max": 2384.15,
      "q1": 1864.49,
-     "q3": 2101.1,
+     "q3": 2102.37,
      "count": 28,
      "count_filtered": 28,
      "samples": [
       {
        "title": "LEICA D-LUX8 Black Premium Compact Digital Camera",
-       "price": 2020.28,
+       "price": 2027.19,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/Kv4AAeSwHuRq2wIH/s-l1200.jpg",
@@ -672,7 +680,7 @@
       },
       {
        "title": "Leica D-LUX8 Compact Digital Camera Used",
-       "price": 2049.14,
+       "price": 2056.15,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/UU0AAeSwJRJrBLq0/s-l960.jpg",
@@ -680,7 +688,7 @@
       },
       {
        "title": "Leica D-LUX8 Compact Digital Camera Used",
-       "price": 2061.39,
+       "price": 2068.44,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/m-kAAeSwmRJrHHa2/s-l960.jpg",
@@ -688,19 +696,19 @@
       },
       {
        "title": "LEICA D-Lux 8 Digital Camera Black",
-       "price": 2067.29,
+       "price": 2074.36,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/IAUAAeSwueJrFzAX/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/801016443888?_skw=Leica+D-Lux+8+camera+-case+-grip+-hood&hash=itemba804cf3f0:g:IAUAAeSwueJrFzAX"
       },
       {
-       "title": "LEICA D-LUX 8 Compact Digital Camera",
-       "price": 2089.06,
+       "title": "Leica D-LUX8 Digital Camera",
+       "price": 2092.14,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/WZEAAeSwhDJqhbej/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/800228756959?_skw=Leica+D-Lux+8+camera+-case+-grip+-hood&hash=itemba5159cddf:g:WZEAAeSwhDJqhbej"
+       "image": "https://i.ebayimg.com/images/g/aJkAAeSwGV1q4taM/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/198753813188?_skw=Leica+D-Lux+8+camera+-case+-grip+-hood&hash=item2e46a682c4:g:aJkAAeSwGV1q4taM"
       }
      ]
     },
@@ -710,26 +718,26 @@
      "name_en": "Leica D-Lux 7",
      "subcategory": "fixed-lens",
      "release_year": 2018,
-     "median": 1378.24,
-     "mean": 1335.55,
-     "min": 964.43,
+     "median": 1380.0,
+     "mean": 1332.64,
+     "min": 966.85,
      "max": 1609.92,
      "q1": 1213.99,
-     "q3": 1487.75,
-     "count": 36,
-     "count_filtered": 36,
+     "q3": 1498.99,
+     "count": 35,
+     "count_filtered": 35,
      "samples": [
       {
-       "title": "Leica D-LUX 7 19116 Silver Compact Digital Camera with Box",
-       "price": 1375.35,
+       "title": "Leica D-Lux 7 20.1MP Compact Digital Camera [Near Mint] From Japan #G426",
+       "price": 1374.95,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/hzkAAeSwmg5quDGo/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/800554877586?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=itemba64ca0292:g:hzkAAeSwmg5quDGo"
+       "image": "https://i.ebayimg.com/images/g/Mi8AAeSwqhZrED9H/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/960319049977?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=itemdf9779d0f9:g:Mi8AAeSwqhZrED9H"
       },
       {
        "title": "leica d-lux 7 BAPE x STASH Limited Edition 17MP digital camera-camouflage",
-       "price": 1376.48,
+       "price": 1379.93,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/0cgAAeSwqcpqprE2/s-l1600.jpg",
@@ -744,20 +752,20 @@
        "url": "https://www.ebay.com/itm/357454666507?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=item5339f55b0b:g:4kIAAeSwJnBonKYx"
       },
       {
-       "title": "Leica D-LUX7 Digital Camera Silver",
-       "price": 1426.47,
+       "title": "Leica D-LUX 7 19116 Silver Compact Digital Camera with Box",
+       "price": 1380.06,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/lXQAAeSw9rBrGdaT/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/840207072933?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=itemc3a03e7ea5:g:lXQAAeSw9rBrGdaT"
+       "image": "https://i.ebayimg.com/images/g/hzkAAeSwmg5quDGo/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/800554877586?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=itemba64ca0292:g:hzkAAeSwmg5quDGo"
       },
       {
-       "title": "Leica D-LUX7 Digital Camera Silver",
-       "price": 1428.07,
+       "title": "LEICA Digital Camera D-LUX7",
+       "price": 1420.58,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/9lwAAeSwGENrGyaG/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/198860251349?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=item2e4cfea0d5:g:9lwAAeSwGENrGyaG"
+       "image": "https://i.ebayimg.com/images/g/cycAAeSwskFqjAxa/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/800555158655?_skw=Leica+D-Lux+7+camera+-case+-grip+-hood&hash=itemba64ce4c7f:g:cycAAeSwskFqjAxa"
       }
      ]
     },
@@ -767,23 +775,15 @@
      "name_en": "Leica D-Lux (Typ 109)",
      "subcategory": "fixed-lens",
      "release_year": 2014,
-     "median": 660.99,
-     "mean": 704.57,
+     "median": 664.5,
+     "mean": 705.22,
      "min": 488.0,
      "max": 1049.89,
-     "q1": 614.5,
-     "q3": 822.38,
-     "count": 33,
-     "count_filtered": 33,
+     "q1": 625.99,
+     "q3": 822.5,
+     "count": 34,
+     "count_filtered": 34,
      "samples": [
-      {
-       "title": "Leica D-LUX (Typ 109) 12.8MP Digital Camera 3.1x Optical Zoom - 95% New",
-       "price": 651.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/r14AAeSwRydqZF24/s-l225.jpg",
-       "url": "https://www.ebay.com/itm/198756701632?_skw=Leica+D-Lux+typ+109+camera&hash=item2e46d295c0:g:r14AAeSwRydqZF24"
-      },
       {
        "title": "Leica D-LUX (Typ 109) 12.8MP Digital Camera 3.1x Optical Zoom 95%new English",
        "price": 660.99,
@@ -815,6 +815,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/5ooAAeSw94Nqh8pM/s-l960.jpg",
        "url": "https://www.ebay.com/itm/920031468528?_skw=Leica+D-Lux+typ+109+camera&hash=itemd636261bf0:g:5ooAAeSw94Nqh8pM"
+      },
+      {
+       "title": "85%NEW Leica D-LUX (Typ 109) 12.8MP Digital Camera 3.1x Optical Zoom English",
+       "price": 723.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/5ooAAeSw94Nqh8pM/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/407181702898?_skw=Leica+D-Lux+typ+109+camera&hash=item5ecdebb6f2:g:5ooAAeSw94Nqh8pM"
       }
      ]
     },
@@ -824,22 +832,30 @@
      "name_en": "Leica C-Lux",
      "subcategory": "fixed-lens",
      "release_year": 2018,
-     "median": 1013.72,
-     "mean": 984.53,
+     "median": 995.99,
+     "mean": 978.77,
      "min": 700.0,
      "max": 1180.0,
-     "q1": 900.0,
-     "q3": 1059.61,
-     "count": 22,
-     "count_filtered": 22,
+     "q1": 873.31,
+     "q3": 1063.23,
+     "count": 23,
+     "count_filtered": 23,
      "samples": [
       {
-       "title": "Leica C-Lux Digital Camera Light Gold",
-       "price": 962.67,
+       "title": "7118 Shots [Mint+++] Leica C-LUX 1546 20MP Digital Camera Midnight Blue w/ Box",
+       "price": 949.48,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/zF8AAeSwno9rHHpC/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/198862410318?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item2e4d1f924e:g:zF8AAeSwno9rHHpC"
+       "image": "https://i.ebayimg.com/images/g/ZJYAAeSw-dNp2Dy3/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/206200676553?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item300284a0c9:g:ZJYAAeSw-dNp2Dy3"
+      },
+      {
+       "title": "Leica C-Lux Typ 1546 20.1MP 4K Compact Digital Camera 19130 Premium Leather Case",
+       "price": 974.23,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/djQAAeSwRSRrIa~V/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/257899694255?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item3c0c0508af:g:djQAAeSwRSRrIa~V"
       },
       {
        "title": "🎦 [MINT w/ BOX] Leica C-LUX 1546 Digital Compact Camera Midnight Blue JAPAN",
@@ -850,28 +866,20 @@
        "url": "https://www.ebay.com/itm/336944658924?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item4e737779ec:g:mNsAAeSwADBqvv8l"
       },
       {
+       "title": "Leica C-LUX Midnight Blue 19130 15x Zoom 4K Camera",
+       "price": 1010.07,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/7NIAAeSw-FxquFEF/s-l640.jpg",
+       "url": "https://www.ebay.com/itm/188833797198?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item2bf75f144e:g:7NIAAeSw-FxquFEF"
+      },
+      {
        "title": "Leica C-Lux Type 1546 20.1MP 4K Compact Digital Camera",
        "price": 1031.45,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/qGoAAeSwnqprHhjH/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/366878408063?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item556ba83d7f:g:qGoAAeSwnqprHhjH"
-      },
-      {
-       "title": "Leica C-LUX Light Gold 19126 Camera",
-       "price": 1045.2,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/vVYAAeSwxipqt8Fd/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/188833797372?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item2bf75f14fc:g:vVYAAeSwxipqt8Fd"
-      },
-      {
-       "title": "Leica C-lux type 1546 20.1MP digital camera - gold",
-       "price": 1048.63,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/6QIAAeSwbodqR7GG/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/377314974993?_skw=Leica+C-Lux+camera+-C-LUX2+-C-LUX3&hash=item57d9b99d11:g:6QIAAeSwbodqR7GG"
       }
      ]
     },
@@ -881,15 +889,23 @@
      "name_en": "Leica V-Lux 5",
      "subcategory": "fixed-lens",
      "release_year": 2019,
-     "median": 1021.29,
-     "mean": 1091.23,
+     "median": 984.99,
+     "mean": 1074.03,
      "min": 909.5,
      "max": 1418.23,
-     "q1": 949.5,
-     "q3": 1276.14,
-     "count": 9,
-     "count_filtered": 9,
+     "q1": 949.0,
+     "q3": 1225.0,
+     "count": 10,
+     "count_filtered": 10,
      "samples": [
+      {
+       "title": "Leica V-LUX 5 Type 7741 Digital Bridge Camera 16x Optical Zoom Exc+++",
+       "price": 949.8,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/cEsAAeSwK45qq8MV/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/900155244480?_skw=Leica+V-Lux+5+camera&hash=itemd1956effc0:g:cEsAAeSwK45qq8MV"
+      },
       {
        "title": "[Top MINT] Leica V-LUX 5 No.7741 Digital Camera in Box From JAPAN",
        "price": 949.99,
@@ -899,24 +915,16 @@
        "url": "https://www.ebay.com/itm/860236545218?_skw=Leica+V-Lux+5+camera&hash=itemc84a17fcc2:g:~MMAAeSwsxZrIXxR"
       },
       {
-       "title": "Leica V-Lux 5 Digital Camera",
-       "price": 973.33,
+       "title": "Tested [Almost Unused] Leica V-LUX 5 Typ 7741 Digital Camera 25-400mm From JAPAN",
+       "price": 1019.99,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/hWoAAeSwbT5rIb3K/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/801047033647?_skw=Leica+V-Lux+5+camera&hash=itemba821fb72f:g:hWoAAeSwbT5rIb3K"
-      },
-      {
-       "title": "Leica V-LUX 5 Type 7741 Digital Bridge Camera 16x Optical Zoom Exc+++",
-       "price": 1021.29,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/cEsAAeSwK45qq8MV/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/900155244480?_skw=Leica+V-Lux+5+camera&hash=itemd1956effc0:g:cEsAAeSwK45qq8MV"
+       "image": "https://i.ebayimg.com/images/g/f2kAAeSw3GJrJSnA/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/138017265745?_skw=Leica+V-Lux+5+camera&hash=item2022785851:g:f2kAAeSw3GJrJSnA"
       },
       {
        "title": "Leica V-LUX 5 Compact Digital Camera",
-       "price": 1047.45,
+       "price": 1051.03,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/tEwAAeSwCL5rB2N8/s-l1600.jpg",
@@ -938,12 +946,12 @@
      "name_en": "Leica X Vario",
      "subcategory": "fixed-lens",
      "release_year": 2013,
-     "median": 1368.88,
-     "mean": 1357.08,
+     "median": 1373.56,
+     "mean": 1359.5,
      "min": 1049.99,
-     "max": 1614.26,
-     "q1": 1212.32,
-     "q3": 1521.01,
+     "max": 1619.78,
+     "q1": 1223.9,
+     "q3": 1526.21,
      "count": 15,
      "count_filtered": 15,
      "samples": [
@@ -965,7 +973,7 @@
       },
       {
        "title": "Leica X VARIO Black (TYP107) Camera",
-       "price": 1368.88,
+       "price": 1373.56,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/ztYAAeSwBN5quJZm/s-l960.jpg",
@@ -973,7 +981,7 @@
       },
       {
        "title": "LEICA X Vario Typ107 Silver Compact Digital Camera Used",
-       "price": 1375.45,
+       "price": 1380.16,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/Qd0AAeSwzitq8UAG/s-l960.jpg",
@@ -981,7 +989,7 @@
       },
       {
        "title": "Leica X Vario Typ 107 Silver Compact Digital Camera",
-       "price": 1376.97,
+       "price": 1381.68,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/FpoAAeSwJeJrCi9D/s-l1600.jpg",
@@ -995,23 +1003,15 @@
      "name_en": "Leica X2",
      "subcategory": "fixed-lens",
      "release_year": 2012,
-     "median": 979.99,
-     "mean": 1038.51,
+     "median": 989.5,
+     "mean": 1054.26,
      "min": 893.97,
-     "max": 1352.45,
-     "q1": 948.25,
-     "q3": 1145.58,
-     "count": 23,
-     "count_filtered": 23,
+     "max": 1460.25,
+     "q1": 949.12,
+     "q3": 1172.75,
+     "count": 24,
+     "count_filtered": 24,
      "samples": [
-      {
-       "title": "Leica X X2 Digital Camera 16.1 MP Histogram Display English Language Silver",
-       "price": 964.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/lkQAAeSwhYVp6J1M/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/298524234310?_skw=Leica+X2+camera&hash=item45816e5246:g:lkQAAeSwhYVp6J1M"
-      },
       {
        "title": "Leica X X2 Digital Camera 16.1 MP Histogram Display English Language Black",
        "price": 964.99,
@@ -1038,11 +1038,19 @@
       },
       {
        "title": "Leica X X2 16.1MP Digital Camera - white - Limited Edition",
-       "price": 1011.63,
+       "price": 1014.17,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/q-UAAeSwtsRqSpaB/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/377320265521?_skw=Leica+X2+camera&hash=item57da0a5731:g:q-UAAeSwtsRqSpaB"
+      },
+      {
+       "title": "[Opt Mint /In Box] Leica X2 16.2 MP Silver Compact Digital Camera From JAPAN",
+       "price": 1044.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/c9kAAeSw0rNqAWCy/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/880205618605?_skw=Leica+X2+camera&hash=itemccf057ddad:g:c9kAAeSw0rNqAWCy"
       }
      ]
     },
@@ -1100,23 +1108,15 @@
      "name_en": "Leica SL (Typ 601)",
      "subcategory": "l-mount",
      "release_year": 2015,
-     "median": 2146.21,
-     "mean": 1980.18,
-     "min": 1300.19,
-     "max": 2432.79,
-     "q1": 1566.99,
-     "q3": 2310.36,
-     "count": 5,
-     "count_filtered": 5,
+     "median": 2174.49,
+     "mean": 2052.22,
+     "min": 1307.25,
+     "max": 2441.12,
+     "q1": 1833.78,
+     "q3": 2382.19,
+     "count": 6,
+     "count_filtered": 6,
      "samples": [
-      {
-       "title": "Leica SL Typ 601 24MP Full Frame Camera Body",
-       "price": 1300.19,
-       "currency": "USD",
-       "condition": "Gebraucht",
-       "image": "https://i.ebayimg.com/images/g/eWwAAeSwHLRq8rR1/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/206688815729?_skw=Leica+SL+typ+601+body+-SL2+-SL3+-summicron+-vario+-grip&hash=item301f9d0a71:g:eWwAAeSwHLRq8rR1"
-      },
       {
        "title": "Leica SL (Typ 601) 24MP Mirrorless Camera Body Only Black HDMI/USB 2.95in",
        "price": 1833.78,
@@ -1127,7 +1127,7 @@
       },
       {
        "title": "LEICA SL Typ601 Body with Box 2 Genuine Batteries Included",
-       "price": 2146.21,
+       "price": 2153.55,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/gosAAeSwVltrFzGP/s-l1200.jpg",
@@ -1135,15 +1135,23 @@
       },
       {
        "title": "Leica SL Typ 601 Body Leica L Mount Mirrorless Camera Used",
-       "price": 2187.94,
+       "price": 2195.43,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/txYAAeSwc15q8T-t/s-l960.jpg",
        "url": "https://www.ebay.com/itm/198782419072?_skw=Leica+SL+typ+601+body+-SL2+-SL3+-summicron+-vario+-grip&hash=item2e485b0080:g:txYAAeSwc15q8T-t"
       },
       {
+       "title": "Leica Leica SL Typ 601 Body Used",
+       "price": 2382.19,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/Y04AAeSwumxq8T~A/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/198782419467?_skw=Leica+SL+typ+601+body+-SL2+-SL3+-summicron+-vario+-grip&hash=item2e485b020b:g:Y04AAeSwumxq8T~A"
+      },
+      {
        "title": "LEICA SL Typ601 Body with Box",
-       "price": 2432.79,
+       "price": 2441.12,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/0hYAAeSwrGZrDKTO/s-l960.jpg",
@@ -1157,18 +1165,18 @@
      "name_en": "Leica CL",
      "subcategory": "l-mount",
      "release_year": 2017,
-     "median": 2738.48,
-     "mean": 2644.14,
-     "min": 2259.61,
+     "median": 2676.45,
+     "mean": 2573.58,
+     "min": 2101.44,
      "max": 2839.99,
-     "q1": 2456.75,
+     "q1": 2315.63,
      "q3": 2831.53,
      "count": 4,
      "count_filtered": 4,
      "samples": [
       {
        "title": "Leica CL A La Carte Mirrorless Digital Camera Body Rare Model Near Mint",
-       "price": 2259.61,
+       "price": 2101.44,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/b-wAAeSw87Vq7uhl/s-l1600.jpg",
@@ -1176,7 +1184,7 @@
       },
       {
        "title": "Leica CL Mirrorless Camera Body with Many Accessories",
-       "price": 2653.89,
+       "price": 2529.82,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/wnwAAeSw0MNrHx6M/s-l1200.jpg",
@@ -1206,34 +1214,18 @@
      "name_en": "Leica TL2",
      "subcategory": "l-mount",
      "release_year": 2017,
-     "median": 1885.14,
-     "mean": 2145.48,
-     "min": 1847.57,
-     "max": 2910.36,
-     "q1": 1865.2,
-     "q3": 2555.93,
-     "count": 5,
-     "count_filtered": 5,
+     "median": 2201.5,
+     "mean": 2337.12,
+     "min": 1891.59,
+     "max": 2918.28,
+     "q1": 1891.59,
+     "q3": 2918.28,
+     "count": 3,
+     "count_filtered": 3,
      "samples": [
       {
-       "title": "Leica TL2 Body Black Used",
-       "price": 1847.57,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/dtUAAeSwDH5rEzyF/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/198845522732?_skw=Leica+TL2+body&hash=item2e4c1de32c:g:dtUAAeSwDH5rEzyF"
-      },
-      {
-       "title": "Leica TL2 Body Black Used",
-       "price": 1882.84,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/eKwAAeSwlF1rEzvU/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/801003539222?_skw=Leica+TL2+body&hash=itemba7f880b16:g:eKwAAeSwlF1rEzvU"
-      },
-      {
        "title": "Leica TL2 Body Silver Excellent Condition #9303",
-       "price": 1885.14,
+       "price": 1891.59,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/ytAAAeSwEU1qi~zC/s-l640.jpg",
@@ -1244,12 +1236,12 @@
        "price": 2201.5,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/sCoAAeSwEVNrJIuc/s-l640.jpg",
-       "url": "https://www.ebay.com/itm/307265509692?_skw=Leica+TL2+body&hash=item478a73993c:g:sCoAAeSwEVNrJIuc"
+       "image": "https://i.ebayimg.com/images/g/6KwAAeSwEZRrJeD-/s-l640.jpg",
+       "url": "https://www.ebay.com/itm/307265509692?_skw=Leica+TL2+body&hash=item478a73993c:g:6KwAAeSwEZRrJeD-"
       },
       {
        "title": "DDP Leica TL2 18188 Silver 24.2MP APS-C Mirrorless Camera Body 4K Tested Japan",
-       "price": 2910.36,
+       "price": 2918.28,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/XTYAAeSwvuFrGZ5r/s-l960.jpg",
@@ -1321,23 +1313,15 @@
      "name_en": "Leica I (Model A)",
      "subcategory": "barnack",
      "release_year": 1925,
-     "median": 2209.98,
-     "mean": 2399.19,
-     "min": 1981.83,
+     "median": 2443.68,
+     "mean": 2503.53,
+     "min": 2100.0,
      "max": 3026.74,
-     "q1": 2040.91,
+     "q1": 2154.99,
      "q3": 2852.06,
-     "count": 5,
-     "count_filtered": 5,
+     "count": 4,
+     "count_filtered": 4,
      "samples": [
-      {
-       "title": "Leica I Model A No 11139 = 35mm film camera made in 1928 + Leitz HEBOO + FOFER",
-       "price": 1981.83,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/duUAAeSwlTNrHXOI/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/407435961314?_skw=Leica+I+Model+A+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=item5edd1363e2:g:duUAAeSwlTNrHXOI"
-      },
       {
        "title": "Leica I Model C Rangefinder Film Camera \"Full CLAd by a Leica Pro - Read\" C931",
        "price": 2100.0,
@@ -1379,10 +1363,10 @@
      "subcategory": "barnack",
      "release_year": 1932,
      "median": 663.37,
-     "mean": 662.37,
+     "mean": 662.7,
      "min": 554.99,
      "max": 749.0,
-     "q1": 599.75,
+     "q1": 600.56,
      "q3": 724.5,
      "count": 5,
      "count_filtered": 5,
@@ -1397,7 +1381,7 @@
       },
       {
        "title": "Leica II Ernst Leitz Wetzlar Black Paint Rangefinder Camera Body #147974 1934",
-       "price": 644.51,
+       "price": 646.13,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/5JYAAeSwuy5rE9Lm/s-l1600.jpg",
@@ -1435,14 +1419,14 @@
      "name_en": "Leica Standard",
      "subcategory": "barnack",
      "release_year": 1932,
-     "median": 891.12,
-     "mean": 834.96,
+     "median": 892.62,
+     "mean": 840.17,
      "min": 499.99,
-     "max": 1108.19,
-     "q1": 761.3,
-     "q3": 949.86,
-     "count": 10,
-     "count_filtered": 10,
+     "max": 1114.23,
+     "q1": 678.08,
+     "q3": 953.56,
+     "count": 9,
+     "count_filtered": 9,
      "samples": [
       {
        "title": "Rare Black Yr.1936 Leica Leitz E Standard  35mm Camera Body Chrom #212656",
@@ -1462,7 +1446,7 @@
       },
       {
        "title": "LEICA Standard Type E L Mount L39 Film Camera Fair Condition",
-       "price": 898.74,
+       "price": 901.81,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/6-sAAeSwJeJrCevk/s-l1600.jpg",
@@ -1493,8 +1477,8 @@
      "subcategory": "barnack",
      "release_year": 1933,
      "median": 985.14,
-     "mean": 1031.55,
-     "min": 664.24,
+     "mean": 1029.43,
+     "min": 670.6,
      "max": 1636.22,
      "q1": 855.99,
      "q3": 1249.18,
@@ -1535,7 +1519,7 @@
       },
       {
        "title": "LEICA Rangefinder Camera III C ELMAR 5CM/3.5",
-       "price": 1089.71,
+       "price": 1038.77,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/JzsAAeSwhPJqjAvS/s-l1600.jpg",
@@ -1598,12 +1582,12 @@
      "name_en": "Leica IIIb",
      "subcategory": "barnack",
      "release_year": 1938,
-     "median": 1000.05,
-     "mean": 1004.64,
+     "median": 1056.28,
+     "mean": 1032.76,
      "min": 880.0,
      "max": 1138.47,
-     "q1": 918.09,
-     "q3": 1091.2,
+     "q1": 944.97,
+     "q3": 1120.55,
      "count": 4,
      "count_filtered": 4,
      "samples": [
@@ -1617,7 +1601,7 @@
       },
       {
        "title": "Leica Leitz IIIb S-T 35mm Rangefinder Film Camera #67010 D1",
-       "price": 956.17,
+       "price": 1009.94,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/x18AAeSwTbRrHHpN/s-l960.jpg",
@@ -1625,7 +1609,7 @@
       },
       {
        "title": "Leica Leitz IIIb S-T 35mm Rangefinder Film Camera #67010 D1",
-       "price": 1043.92,
+       "price": 1102.62,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/UGoAAeSwbUdrHHa0/s-l960.jpg",
@@ -1647,18 +1631,18 @@
      "name_en": "Leica IIIc",
      "subcategory": "barnack",
      "release_year": 1940,
-     "median": 929.99,
-     "mean": 1164.7,
-     "min": 728.99,
+     "median": 915.99,
+     "mean": 1107.09,
+     "min": 701.14,
      "max": 2120.81,
-     "q1": 778.01,
-     "q3": 1399.0,
-     "count": 7,
-     "count_filtered": 7,
+     "q1": 754.83,
+     "q3": 1346.57,
+     "count": 8,
+     "count_filtered": 8,
      "samples": [
       {
        "title": "Leica IIIC Gray Rangefinder Wartime 35mm Film Camera",
-       "price": 778.01,
+       "price": 780.67,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/qKkAAeSwJmhqhd-E/s-l1600.jpg",
@@ -1704,23 +1688,15 @@
      "name_en": "Leica IIIf",
      "subcategory": "barnack",
      "release_year": 1950,
-     "median": 939.3,
-     "mean": 982.38,
+     "median": 939.98,
+     "mean": 982.26,
      "min": 823.99,
      "max": 1199.0,
-     "q1": 904.5,
-     "q3": 1137.92,
-     "count": 17,
-     "count_filtered": 16,
+     "q1": 919.99,
+     "q3": 1134.99,
+     "count": 18,
+     "count_filtered": 17,
      "samples": [
-      {
-       "title": "Leica IIIf Self Timer Rangefinder Film Camera Body Classic from Japan D0528",
-       "price": 937.52,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/jwkAAeSwZSxqF~c9/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/278030092311?_skw=Leica+IIIf+rangefinder+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=item40bbe28817:g:jwkAAeSwZSxqF~c9"
-      },
       {
        "title": "Leica IIIf Self-Timer 35mm Film Rangefinder Camera Body from Japan M1207",
        "price": 938.61,
@@ -1747,11 +1723,19 @@
       },
       {
        "title": "Leica IIIF Red Dial Film Rangefinder Camera w/ 50mm F3.5 Elmar & Case -Excellent",
-       "price": 951.76,
+       "price": 954.15,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/9ocAAeSwbIdrI8Aa/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/820492562165?_skw=Leica+IIIf+rangefinder+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=itembf092aeef5:g:9ocAAeSwbIdrI8Aa"
+      },
+      {
+       "title": "Black Paint [MINT] Red Dial Leica IIIf 3f Rangefinder Film Camera Self Timer JP",
+       "price": 969.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/xUIAAeSw-8VrJdal/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/820478077945?_skw=Leica+IIIf+rangefinder+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=itembf084debf9:g:xUIAAeSw-8VrJdal"
       }
      ]
     },
@@ -1761,31 +1745,15 @@
      "name_en": "Leica IIIg",
      "subcategory": "barnack",
      "release_year": 1957,
-     "median": 1900.0,
-     "mean": 1979.31,
-     "min": 1890.0,
+     "median": 2147.92,
+     "mean": 2147.92,
+     "min": 2147.92,
      "max": 2147.92,
-     "q1": 1890.0,
+     "q1": 2147.92,
      "q3": 2147.92,
-     "count": 3,
-     "count_filtered": 3,
+     "count": 1,
+     "count_filtered": 1,
      "samples": [
-      {
-       "title": "Leica DBP Ernst Leitz GMBH Wetzlar IIIG 35mm Rangefinder Film Camera Body Silver",
-       "price": 1890.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/OzIAAOSwkORhE0tA/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/256974274572?_skw=Leica+IIIg+rangefinder+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=item3bd4dc400c:g:OzIAAOSwkORhE0tA"
-      },
-      {
-       "title": "Ex+ Leica Leitz Wetzlar IIIG Rangefinder Camera Body Silver 892888 Year 1957",
-       "price": 1900.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/8iQAAOSwIq5mZS5P/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/286639096885?_skw=Leica+IIIg+rangefinder+camera+-replica+-miniature+-book+-manual+-guide+-lens+-filter+-panasonic+-voigtlander+-canon&hash=item42bd058435:g:8iQAAOSwIq5mZS5P"
-      },
       {
        "title": "Leica IIIg 35mm Film Rangefinder Screw Mount Camera Body Leitz from Japan M1109",
        "price": 2147.92,
@@ -1802,15 +1770,23 @@
      "name_en": "Leica M3",
      "subcategory": "rangefinder",
      "release_year": 1954,
-     "median": 1866.7,
-     "mean": 1896.9,
-     "min": 1108.19,
+     "median": 1864.91,
+     "mean": 1895.0,
+     "min": 1114.23,
      "max": 2674.0,
-     "q1": 1641.49,
+     "q1": 1649.89,
      "q3": 2199.99,
-     "count": 87,
-     "count_filtered": 87,
+     "count": 89,
+     "count_filtered": 89,
      "samples": [
+      {
+       "title": "Original Leitz Leica Camera Single Stroke M3 Body S#: 984xxx in Excellent Cond.",
+       "price": 1837.5,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/AHwAAeSw10RqEgJI/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/206315038638?_skw=Leica+M3+camera+body&hash=item300955a7ae:g:AHwAAeSw10RqEgJI"
+      },
       {
        "title": ":Leica M3 Single Stroke 35mm Film Rangefinder Camera Body - 1M Serial (7294)",
        "price": 1851.48,
@@ -1821,7 +1797,7 @@
       },
       {
        "title": "Leitz Leica M3 camera body SS chrome 35mm rangefinder original boxed",
-       "price": 1854.81,
+       "price": 1864.91,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/C6UAAeSwzIdrEmcL/s-l1600.jpg",
@@ -1834,14 +1810,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/p50AAeSw5nNqr36z/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/287597434852?_skw=Leica+M3+camera+body&hash=item42f62497e4:g:p50AAeSw5nNqr36z"
-      },
-      {
-       "title": "Leica M3 Double Stroke Chrome Body Film Camera Tested Working Used",
-       "price": 1870.42,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/J5EAAeSwmVVq4UOT/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/860090365207?_skw=Leica+M3+camera+body&hash=itemc841617517:g:J5EAAeSwmVVq4UOT"
       },
       {
        "title": "Leica M3 (Single Stroke) 35mm Film Rangefinder Camera Body (Chrome) #Z-14461",
@@ -1859,18 +1827,18 @@
      "name_en": "Leica M2",
      "subcategory": "rangefinder",
      "release_year": 1957,
-     "median": 2115.36,
-     "mean": 2073.13,
+     "median": 2118.68,
+     "mean": 2085.18,
      "min": 1499.99,
      "max": 2599.99,
-     "q1": 1786.99,
-     "q3": 2336.2,
-     "count": 24,
-     "count_filtered": 24,
+     "q1": 1809.99,
+     "q3": 2339.99,
+     "count": 23,
+     "count_filtered": 23,
      "samples": [
       {
        "title": "Leitz Leica M2 camera body version 3 with matching number on box",
-       "price": 2068.13,
+       "price": 2079.39,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/qasAAeSw0NFrEmTY/s-l1600.jpg",
@@ -1974,11 +1942,11 @@
      "subcategory": "rangefinder",
      "release_year": 1971,
      "median": 1629.0,
-     "mean": 1706.97,
+     "mean": 1681.27,
      "min": 1079.99,
      "max": 2528.99,
      "q1": 1379.99,
-     "q3": 2063.0,
+     "q3": 2025.0,
      "count": 27,
      "count_filtered": 27,
      "samples": [
@@ -2007,20 +1975,20 @@
        "url": "https://www.ebay.com/itm/920225414891?_skw=Leica+M5+camera+body&hash=itemd641b57eeb:g:egMAAeSwVzprFbNb"
       },
       {
+       "title": "3 Lug [Top Mint] Leica M5 Black Rangefinder 35mm Film Camera Body from Japan",
+       "price": 1639.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/jYcAAeSw75Zqbifa/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/880197553979?_skw=Leica+M5+camera+body&hash=itemccefdccf3b:g:jYcAAeSw75Zqbifa"
+      },
+      {
        "title": "\"NEAR MINT\"Leica M5 1-Lug Rangefinder 35mm Film Camera Body (Meter Works) #6373",
        "price": 1650.0,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/drkAAeSwwQtrGUBA/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/198856255666?_skw=Leica+M5+camera+body&hash=item2e4cc1a8b2:g:drkAAeSwwQtrGUBA"
-      },
-      {
-       "title": "Leica M5 Black Rangefinder Film Camera Body Used Japan",
-       "price": 1738.65,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/IGQAAOSwXYhn9zJd/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/316628158936?_skw=Leica+M5+camera+body&hash=item49b88249d8:g:IGQAAOSwXYhn9zJd"
       }
      ]
     },
@@ -2047,22 +2015,14 @@
      "subcategory": "rangefinder",
      "release_year": 1977,
      "median": 1929.0,
-     "mean": 2109.79,
-     "min": 1739.99,
+     "mean": 2143.79,
+     "min": 1799.99,
      "max": 2550.0,
-     "q1": 1769.99,
+     "q1": 1854.99,
      "q3": 2539.99,
      "count": 5,
      "count_filtered": 5,
      "samples": [
-      {
-       "title": "[MINT] Leica Leitz M4-2 Black 35mm Rangefinder Film Camera Body Canada JAPAN",
-       "price": 1739.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/D~cAAeSwekxrGTCl/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/960290702587?_skw=Leica+M4-2+camera+body&hash=itemdf95c944fb:g:D~cAAeSwekxrGTCl"
-      },
       {
        "title": "⏯️ [NEAR MINT] Leica M4-2 Black Rangefinder 35mm Film Camera Body from JAPAN",
        "price": 1799.99,
@@ -2070,6 +2030,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/n8wAAeSwWP5rDw4V/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/960262012545?_skw=Leica+M4-2+camera+body&hash=itemdf94137e81:g:n8wAAeSwWP5rDw4V"
+      },
+      {
+       "title": "[MINT] Leica Leitz M4-2 Black 35mm Rangefinder Film Camera Body Canada JAPAN",
+       "price": 1909.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/D~cAAeSwekxrGTCl/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/960290702587?_skw=Leica+M4-2+camera+body&hash=itemdf95c944fb:g:D~cAAeSwekxrGTCl"
       },
       {
        "title": "[MINT] Leica M4-2 Black Rangefinder 35mm Film Camera Body CANADA From JAPAN",
@@ -2160,14 +2128,14 @@
      "name_en": "Leica M6",
      "subcategory": "rangefinder",
      "release_year": 1984,
-     "median": 3230.83,
-     "mean": 3331.16,
+     "median": 3279.4,
+     "mean": 3538.48,
      "min": 2990.0,
-     "max": 3873.0,
+     "max": 4350.0,
      "q1": 3095.0,
-     "q3": 3567.33,
-     "count": 4,
-     "count_filtered": 4,
+     "q3": 4111.5,
+     "count": 5,
+     "count_filtered": 5,
      "samples": [
       {
        "title": "LEICA LEITZ M6 PANDA 10414 SILVER CHROME +BLACK RANGEFINDER CAMERA BODY RARE!",
@@ -2187,7 +2155,7 @@
       },
       {
        "title": "Leica M6 Rangefinder 35mm Film Camera Body Chrome 10414",
-       "price": 3261.66,
+       "price": 3279.4,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/t0kAAeSwoU1rJGAb/s-l1600.jpg",
@@ -2200,6 +2168,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/iFAAAeSwcHlrJG4p/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/227651358926?_skw=Leica+M6+camera+body+-TTL&hash=item35011410ce:g:iFAAAeSwcHlrJG4p"
+      },
+      {
+       "title": "Leica M6 Rangefinder Camera Body Black Paint Repaint w/Cap",
+       "price": 4350.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/zhUAAOSwUupm3spr/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/256916502949?_skw=Leica+M6+camera+body+-TTL&hash=item3bd16ab9a5:g:zhUAAOSwUupm3spr"
       }
      ]
     },
@@ -2209,14 +2185,14 @@
      "name_en": "Leica M6 TTL",
      "subcategory": "rangefinder",
      "release_year": 1998,
-     "median": 3999.99,
-     "mean": 3994.87,
+     "median": 3876.36,
+     "mean": 3986.94,
      "min": 2639.99,
      "max": 5539.98,
      "q1": 3349.98,
      "q3": 4598.99,
-     "count": 35,
-     "count_filtered": 35,
+     "count": 34,
+     "count_filtered": 34,
      "samples": [
       {
        "title": "0.85 TTL [N MINT] Leica M6 Silver Rangefinder 35mm Film Camera Body From JAPAN",
@@ -2266,18 +2242,18 @@
      "name_en": "Leica M7",
      "subcategory": "rangefinder",
      "release_year": 2002,
-     "median": 3943.97,
-     "mean": 3943.97,
-     "min": 3943.97,
-     "max": 3943.97,
-     "q1": 3943.97,
-     "q3": 3943.97,
+     "median": 3981.64,
+     "mean": 3981.64,
+     "min": 3981.64,
+     "max": 3981.64,
+     "q1": 3981.64,
+     "q3": 3981.64,
      "count": 1,
      "count_filtered": 1,
      "samples": [
       {
        "title": "Leica M7 0.85 Black Chrome 35mm Film Rangefinder Camera Body",
-       "price": 3943.97,
+       "price": 3981.64,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/CqsAAeSwhrlq8-LL/s-l1600.jpg",
@@ -2396,11 +2372,11 @@
      "subcategory": "slr",
      "release_year": 1968,
      "median": 542.4,
-     "mean": 561.83,
+     "mean": 558.62,
      "min": 369.99,
      "max": 880.0,
      "q1": 416.99,
-     "q3": 662.94,
+     "q3": 650.09,
      "count": 8,
      "count_filtered": 8,
      "samples": [
@@ -2430,7 +2406,7 @@
       },
       {
        "title": "Leica LEICAFLEX SL Silver Original Box Case Cap SLR Film Camera Body",
-       "price": 592.66,
+       "price": 564.96,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/55sAAeSwVJFrJGDi/s-l1200.jpg",
@@ -2438,7 +2414,7 @@
       },
       {
        "title": "[Exc+4 Tested] LEICAFLEX SL Black 35mm SLR Film Camera Body Leitz Wetzlar",
-       "price": 733.22,
+       "price": 735.22,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/F3wAAeSwoOVrIG6I/s-l1200.jpg",
@@ -2542,7 +2518,7 @@
      "subcategory": "slr",
      "release_year": 1986,
      "median": 489.99,
-     "mean": 474.48,
+     "mean": 474.86,
      "min": 394.99,
      "max": 539.99,
      "q1": 395.0,
@@ -2560,7 +2536,7 @@
       },
       {
        "title": "Leica R5 Camera Leitz Excellent Condition Excellent Condition Body Film Black",
-       "price": 488.51,
+       "price": 491.16,
        "currency": "USD",
        "condition": "Usato",
        "image": "https://i.ebayimg.com/images/g/EaMAAOSwSBpf0Md1/s-l960.jpg",
@@ -2598,11 +2574,11 @@
      "name_en": "Leica R6",
      "subcategory": "slr",
      "release_year": 1988,
-     "median": 671.85,
-     "mean": 728.03,
+     "median": 675.5,
+     "mean": 729.09,
      "min": 659.9,
      "max": 839.98,
-     "q1": 664.65,
+     "q1": 665.5,
      "q3": 819.49,
      "count": 5,
      "count_filtered": 5,
@@ -2617,7 +2593,7 @@
       },
       {
        "title": "Used Leica R6 Camera Body",
-       "price": 669.41,
+       "price": 671.09,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/uFwAAeSw5ItrGsdo/s-l1600.jpg",
@@ -2625,7 +2601,7 @@
       },
       {
        "title": "Leica R6 SLR Kamera Body Gehäuse #2026#",
-       "price": 671.85,
+       "price": 675.5,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/0nAAAeSwO2lqvf5m/s-l1600.jpg",
@@ -2712,18 +2688,18 @@
      "name_en": "Leica R7",
      "subcategory": "slr",
      "release_year": 1992,
-     "median": 619.41,
-     "mean": 634.23,
+     "median": 623.38,
+     "mean": 636.49,
      "min": 359.99,
-     "max": 1003.17,
-     "q1": 498.49,
+     "max": 1008.62,
+     "q1": 499.88,
      "q3": 711.99,
      "count": 20,
      "count_filtered": 20,
      "samples": [
       {
        "title": "Leica Leitz Leica R7 Chrome Body 10067 #1999329 Analog Camera",
-       "price": 626.7,
+       "price": 628.27,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/ZX8AAeSwBQtq~UO0/s-l1200.jpg",
@@ -2769,11 +2745,11 @@
      "name_en": "Leica R8",
      "subcategory": "slr",
      "release_year": 1996,
-     "median": 866.94,
-     "mean": 908.31,
+     "median": 869.33,
+     "mean": 910.25,
      "min": 749.99,
      "max": 1268.4,
-     "q1": 805.28,
+     "q1": 809.66,
      "q3": 1025.03,
      "count": 15,
      "count_filtered": 14,
@@ -2796,7 +2772,7 @@
       },
       {
        "title": "LEITZ LEICA R8 R-8 SILVER BODY MADE IN GERMANY CLA SERVICED TESTED R SYSTEM 1996",
-       "price": 878.88,
+       "price": 883.66,
        "currency": "USD",
        "condition": "Usado",
        "image": "https://i.ebayimg.com/images/g/sFsAAOSwiQlbh8M9/s-l1600.jpg",
@@ -2804,7 +2780,7 @@
       },
       {
        "title": "Leica R8 + Original BOX & CASE Leitz Excellent Condition Ottime Condizioni Body",
-       "price": 894.87,
+       "price": 899.75,
        "currency": "USD",
        "condition": "Usato",
        "image": "https://i.ebayimg.com/images/g/V84AAeSwVaZpq8v7/s-l960.jpg",
@@ -2812,7 +2788,7 @@
       },
       {
        "title": "Leica R8 + Original BOX & CASE Leitz Excellent Condition Body",
-       "price": 925.81,
+       "price": 930.84,
        "currency": "USD",
        "condition": "Usato",
        "image": "https://i.ebayimg.com/images/g/OMUAAOSwi9Bj95yw/s-l960.jpg",
@@ -2826,38 +2802,30 @@
      "name_en": "Leica R9",
      "subcategory": "slr",
      "release_year": 2002,
-     "median": 1421.2,
-     "mean": 1603.67,
-     "min": 1417.39,
+     "median": 1425.1,
+     "mean": 1668.37,
+     "min": 1425.1,
      "max": 2154.91,
-     "q1": 1417.39,
-     "q3": 1789.95,
-     "count": 4,
-     "count_filtered": 4,
+     "q1": 1425.1,
+     "q3": 2154.91,
+     "count": 3,
+     "count_filtered": 3,
      "samples": [
       {
-       "title": "Leica 10090 - Leica R9 Body Kit Anthracite \"1a Condition/Tested\" - Excellent!",
-       "price": 1417.39,
-       "currency": "USD",
-       "condition": "Gebraucht",
-       "image": "https://i.ebayimg.com/images/g/-pkAAeSwu-ZpwrXr/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/178322498522?_skw=Leica+R9+body+-summicron+-summilux+-elmarit+-motor&hash=item2984d963da:g:-pkAAeSwu-ZpwrXr"
-      },
-      {
        "title": "Leica 10090 - Leica R9 Body Kit Charcoal \"Excellent Condition/Tested\" - RARE!",
-       "price": 1417.39,
+       "price": 1425.1,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/2TEAAeSwbUVq9HPk/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/880105636173?_skw=Leica+R9+body+-summicron+-summilux+-elmarit+-motor&hash=itemccea62414d:g:2TEAAeSwbUVq9HPk"
       },
       {
-       "title": "Leica R9 35mm SLR Film Camera Body SN 2882555",
-       "price": 1425.0,
+       "title": "Leica 10090 - Leica R9 Body Kit Anthracite \"1a Condition/Tested\" - Excellent!",
+       "price": 1425.1,
        "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/30IAAeSwRWBrF4u9/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/407429384235?_skw=Leica+R9+body+-summicron+-summilux+-elmarit+-motor&hash=item5edcaf082b:g:30IAAeSwRWBrF4u9"
+       "condition": "Gebraucht",
+       "image": "https://i.ebayimg.com/images/g/-pkAAeSwu-ZpwrXr/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/178322498522?_skw=Leica+R9+body+-summicron+-summilux+-elmarit+-motor&hash=item2984d963da:g:-pkAAeSwu-ZpwrXr"
       },
       {
        "title": "Leica R9 Black 35mm SLR Film Camera Body",
@@ -2875,15 +2843,31 @@
      "name_en": "Leica Minilux",
      "subcategory": "compact",
      "release_year": 1995,
-     "median": 1640.46,
-     "mean": 1669.31,
-     "min": 1222.76,
+     "median": 1609.72,
+     "mean": 1649.69,
+     "min": 1221.12,
      "max": 2544.99,
-     "q1": 1390.0,
-     "q3": 1920.0,
-     "count": 30,
-     "count_filtered": 30,
+     "q1": 1385.0,
+     "q3": 1909.95,
+     "count": 33,
+     "count_filtered": 33,
      "samples": [
+      {
+       "title": "Leica Minilux Film Camera Summarit 40mm f2.4 Point and shoot",
+       "price": 1530.08,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/c3MAAeSwD-ZrILxy/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/147734980722?_skw=Leica+Minilux+camera+-case+-manual+-battery&hash=item2265b0e872:g:c3MAAeSwD-ZrILxy"
+      },
+      {
+       "title": "Leica minilux zoom 35mm Point & Shoot Film Camera + CF Flash #67111 T",
+       "price": 1557.42,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/WA8AAeSw~8NrJbE8/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/801058581348?_skw=Leica+Minilux+camera+-case+-manual+-battery&hash=itemba82cfeb64:g:WA8AAeSw~8NrJbE8"
+      },
       {
        "title": "Leica Minilux 35mm Zoom Point & Shoot Film Camera Silver. Fully Tested.",
        "price": 1609.72,
@@ -2907,22 +2891,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/OYoAAeSw2VhqcQTT/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/278244289087?_skw=Leica+Minilux+camera+-case+-manual+-battery&hash=item40c8a6ea3f:g:OYoAAeSw2VhqcQTT"
-      },
-      {
-       "title": "All Works [MINT] Leica Minilux DB Exclusive Point & Shoot Film Camera From JAPAN",
-       "price": 1699.98,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/T48AAeSw4qZrCp1q/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/900128548825?_skw=Leica+Minilux+camera+-case+-manual+-battery&hash=itemd193d7a7d9:g:T48AAeSw4qZrCp1q"
-      },
-      {
-       "title": "Film Camera Model MINILUX ZOOM LEICA",
-       "price": 1734.12,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/s~8AAeSwYVZq~-YF/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/900106224908?_skw=Leica+Minilux+camera+-case+-manual+-battery&hash=itemd19283050c:g:s~8AAeSwYVZq~-YF"
       }
      ]
     },
@@ -2932,23 +2900,15 @@
      "name_en": "Leica Minilux Zoom",
      "subcategory": "compact",
      "release_year": 1998,
-     "median": 989.89,
-     "mean": 1000.26,
+     "median": 990.57,
+     "mean": 1006.8,
      "min": 799.99,
-     "max": 1231.32,
-     "q1": 939.0,
-     "q3": 1071.45,
-     "count": 39,
-     "count_filtered": 37,
+     "max": 1250.0,
+     "q1": 939.49,
+     "q3": 1103.6,
+     "count": 41,
+     "count_filtered": 38,
      "samples": [
-      {
-       "title": "Film Camera Leica Minilux Zoom Gold Vintage Travel 35mm Vario Elmar 35-70mm",
-       "price": 988.67,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/Rm4AAeSwvohpxWTC/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/800999182001?_skw=Leica+Minilux+Zoom+camera+-case+-manual+-battery&hash=itemba7f458eb1:g:Rm4AAeSwvohpxWTC"
-      },
       {
        "title": "Leica Minilux Zoom 35-70mm Vario-Elmar Point & Shoot 35mm Film Camera Near MINT",
        "price": 989.89,
@@ -2980,6 +2940,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/5mcAAeSwoHRrC0nV/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/820410642219?_skw=Leica+Minilux+Zoom+camera+-case+-manual+-battery&hash=itembf0448ef2b:g:5mcAAeSwoHRrC0nV"
+      },
+      {
+       "title": "Leica Minilux zoom 35mm point and shoot camera",
+       "price": 1022.84,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/NRwAAeSwtnlodjk9/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/257017675399?_skw=Leica+Minilux+Zoom+camera+-case+-manual+-battery&hash=item3bd7727e87:g:NRwAAeSwtnlodjk9"
       }
      ]
     },
@@ -2989,12 +2957,12 @@
      "name_en": "Leica CM",
      "subcategory": "compact",
      "release_year": 2003,
-     "median": 1426.26,
-     "mean": 1433.85,
+     "median": 1429.86,
+     "mean": 1448.52,
      "min": 949.0,
      "max": 2039.98,
-     "q1": 1108.19,
-     "q3": 1641.49,
+     "q1": 1114.23,
+     "q3": 1690.22,
      "count": 22,
      "count_filtered": 22,
      "samples": [
@@ -3008,7 +2976,7 @@
       },
       {
        "title": "Vintage Leitz Leica IIIf camera M39 Screw Mount w. Leitz Elmar 3.5/5cm RED Scal",
-       "price": 1321.51,
+       "price": 1328.71,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/1ZYAAeSwnfBrEmcW/s-l1600.jpg",
@@ -3031,12 +2999,12 @@
        "url": "https://www.ebay.com/itm/800963111858?_skw=Leica+CM+camera+-case+-manual+-battery&hash=itemba7d1f2bb2:g:EtcAAeSwpU9qTrhF"
       },
       {
-       "title": "Vintage Leica D.R.P. Ernst Leitz Wetzlar Camera f=5cm 1:2,No224366",
-       "price": 1631.69,
+       "title": "Vintage Leica IIIB Camera Body No. 336002 w. Elmar 3.5/5cm Screw Mount",
+       "price": 1650.43,
        "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/nyQAAOSwf7Bh8wOb/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/384859406655?_skw=Leica+CM+camera+-case+-manual+-battery&hash=item599b68813f:g:nyQAAOSwf7Bh8wOb"
+       "condition": "Gebraucht",
+       "image": "https://i.ebayimg.com/images/g/WHcAAeSwgG5rEmVR/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/267863070251?_skw=Leica+CM+camera+-case+-manual+-battery&hash=item3e5de2162b:g:WHcAAeSwgG5rEmVR"
       }
      ]
     }
@@ -3073,14 +3041,14 @@
      "name_en": "Leica Elmarit-M 28mm f/2.8 ASPH",
      "subcategory": "m-mount",
      "focal_length_min": 28,
-     "median": 2296.83,
-     "mean": 2213.23,
+     "median": 2239.99,
+     "mean": 2197.43,
      "min": 1799.0,
      "max": 2529.0,
      "q1": 1911.12,
-     "q3": 2467.61,
-     "count": 12,
-     "count_filtered": 12,
+     "q3": 2395.83,
+     "count": 13,
+     "count_filtered": 13,
      "samples": [
       {
        "title": "[Mint] Leica Elmarit-M 28mm f/2.8 ASPH Lens #11606 Boston Seller",
@@ -3099,6 +3067,14 @@
        "url": "https://www.ebay.com/itm/860098474619?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=itemc841dd327b:g:C1kAAeSwSwpq5Nwa"
       },
       {
+       "title": "Rare![Almost Unused in Box] Leica Elmarit-M 28mm f/2.8 ASPH. 6bit lens Japan",
+       "price": 2239.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/N0wAAeSwz85rJWAa/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/801057642521?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=itemba82c19819:g:N0wAAeSwz85rJWAa"
+      },
+      {
        "title": "Leica 28mm f2.8 Elmarit-M ASPH Lens 6-bit E39 Germany",
        "price": 2364.67,
        "currency": "USD",
@@ -3107,20 +3083,12 @@
        "url": "https://www.ebay.com/itm/117160501584?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=item1b474f6150:g:aGEAAeSw6wJp64RY"
       },
       {
-       "title": "Leica 11677 Elmarit M 28mm f:2.8 ASPH lens complete MINT IN BOX, US SELLER",
-       "price": 2425.0,
+       "title": "Leica Elmarit M f2.8/28mm ASPH. Black Used",
+       "price": 2366.66,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/EJYAAeSwgfVrHXs-/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/206765458624?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=item30242e84c0:g:EJYAAeSwgfVrHXs-"
-      },
-      {
-       "title": "Leica ELMARIT-M 28mm F2.8 ASPH 11606 - Very Clean in Box",
-       "price": 2452.51,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/PkkAAeSw9kBqnI4E/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/287568015903?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=item42f463b21f:g:PkkAAeSw9kBqnI4E"
+       "image": "https://i.ebayimg.com/images/g/LNAAAeSwpTFrHxk~/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/198866458205?_skw=Leica+Elmarit-M+28mm+f%2F2.8+ASPH+-hood+-cap+-finder&hash=item2e4d5d565d:g:LNAAAeSwpTFrHxk~"
       }
      ]
     },
@@ -3130,8 +3098,8 @@
      "name_en": "Leica Summaron-M 28mm f/5.6",
      "subcategory": "m-mount",
      "focal_length_min": 28,
-     "median": 2425.1,
-     "mean": 2421.27,
+     "median": 2388.51,
+     "mean": 2408.29,
      "min": 2119.0,
      "max": 2640.0,
      "q1": 2229.99,
@@ -3148,8 +3116,16 @@
        "url": "https://www.ebay.com/itm/267761258553?_skw=Leica+Summaron-M+28mm+f%2F5.6+-hood+-cap+-finder&hash=item3e57d09039:g:2H0AAeSwPuhqQe16"
       },
       {
+       "title": "Leica Summaron M28mm F5.6",
+       "price": 2375.15,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/Dp8AAeSwtthrFI3r/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/198847633547?_skw=Leica+Summaron-M+28mm+f%2F5.6+-hood+-cap+-finder&hash=item2e4c3e188b:g:Dp8AAeSwtthrFI3r"
+      },
+      {
        "title": "LEICA Summaron M 28mm f5.6 Lens 11695 Maintained",
-       "price": 2380.36,
+       "price": 2388.51,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/IkkAAeSwXeFqhbPZ/s-l960.jpg",
@@ -3162,14 +3138,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/4DQAAeSwSg9qrw1A/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/147622319070?_skw=Leica+Summaron-M+28mm+f%2F5.6+-hood+-cap+-finder&hash=item225ef9d3de:g:4DQAAeSwSg9qrw1A"
-      },
-      {
-       "title": "Leica Summaron M28mm F5.6",
-       "price": 2500.16,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/Dp8AAeSwtthrFI3r/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/198847633547?_skw=Leica+Summaron-M+28mm+f%2F5.6+-hood+-cap+-finder&hash=item2e4c3e188b:g:Dp8AAeSwtthrFI3r"
       },
       {
        "title": "Leica Summaron-M 28mm/F5.6 Boxed #88931",
@@ -3187,18 +3155,18 @@
      "name_en": "Leica Summicron-M 28mm f/2 ASPH",
      "subcategory": "m-mount",
      "focal_length_min": 28,
-     "median": 2810.08,
-     "mean": 2768.81,
-     "min": 2291.05,
-     "max": 3144.87,
-     "q1": 2647.72,
-     "q3": 2899.49,
+     "median": 2828.15,
+     "mean": 2812.33,
+     "min": 2303.52,
+     "max": 3184.99,
+     "q1": 2654.97,
+     "q3": 3021.93,
      "count": 8,
      "count_filtered": 8,
      "samples": [
       {
        "title": "Leica Summicron-M 28mm f2 ASPH. Lens, Black (11604) For M Mount, 6 Bit, Boxed",
-       "price": 2759.18,
+       "price": 2785.54,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/XjQAAeSwbc1qIlMe/s-l1600.jpg",
@@ -3206,7 +3174,7 @@
       },
       {
        "title": "Leica Summicron-M 28mm F2 ASPH 11604 Used",
-       "price": 2860.98,
+       "price": 2870.77,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/tVwAAeSwT6hq9OlI/s-l960.jpg",
@@ -3221,20 +3189,20 @@
        "url": "https://www.ebay.com/itm/128197672653?_skw=Leica+Summicron-M+28mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item1dd92d3ecd:g:O~QAAeSwSa1q-oWs"
       },
       {
-       "title": "[Almost Unused] Leica Leitz Summicron M 28mm f/2 E46 ASPH Lens 11604 From JAPAN",
-       "price": 2899.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/9QIAAeSwh3Nqg6j-/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/158200301744?_skw=Leica+Summicron-M+28mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item24d57908b0:g:9QIAAeSwh3Nqg6j-"
-      },
-      {
        "title": "Leica Summicron-M 28mm F/2 ASPH 6-Bit Coded M Mount E46 Lens from Japan M1113",
        "price": 3144.87,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/L7YAAeSwUUNq9nNu/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/940087757847?_skw=Leica+Summicron-M+28mm+f%2F2+ASPH+-hood+-cap+-finder&hash=itemdae198cc17:g:L7YAAeSwUUNq9nNu"
+      },
+      {
+       "title": "[Almost Unused] Leica Leitz Summicron M 28mm f/2 E46 ASPH Lens 11604 From JAPAN",
+       "price": 3184.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/9QIAAeSwh3Nqg6j-/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/158200301744?_skw=Leica+Summicron-M+28mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item24d57908b0:g:9QIAAeSwh3Nqg6j-"
       }
      ]
     },
@@ -3244,22 +3212,22 @@
      "name_en": "Leica Summicron-M 35mm f/2 ASPH",
      "subcategory": "m-mount",
      "focal_length_min": 35,
-     "median": 2623.75,
-     "mean": 2661.0,
-     "min": 1999.77,
+     "median": 2611.87,
+     "mean": 2634.59,
+     "min": 2010.64,
      "max": 3359.1,
-     "q1": 2399.99,
-     "q3": 2910.06,
-     "count": 47,
-     "count_filtered": 47,
+     "q1": 2399.74,
+     "q3": 2895.52,
+     "count": 48,
+     "count_filtered": 48,
      "samples": [
       {
-       "title": "Leica Leitz Summicron-M 35mm F/2 ASPH. Lens for Leica M #66831 T",
-       "price": 2622.17,
+       "title": "\"ALMOST UNUSED w/ Box\" Leica Summicron M 35mm f/2 ASPH Black E39 11879 JAPAN",
+       "price": 2599.99,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/DvwAAeSw2DhrCLZI/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/198827364939?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item2e4b08d24b:g:DvwAAeSw2DhrCLZI"
+       "image": "https://i.ebayimg.com/images/g/7RkAAeSwMMRq6o7I/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/227596703227?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item34fdd215fb:g:7RkAAeSwMMRq6o7I"
       },
       {
        "title": "Leica Summicron-M 35mm F2 ASPH Black M-Mount Wide Angle Lens Version M0926",
@@ -3270,8 +3238,16 @@
        "url": "https://www.ebay.com/itm/278410659829?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item40d29187f5:g:zjoAAeSwGTZqt3ti"
       },
       {
-       "title": "Leica Summicron-M 35mm f/2 ASPH Lens 11879 Boxed MINT - Black M",
-       "price": 2664.36,
+       "title": "Leica Leitz Summicron-M 35mm F/2 ASPH. Lens for Leica M #66831 T",
+       "price": 2631.14,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/DvwAAeSw2DhrCLZI/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/198827364939?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item2e4b08d24b:g:DvwAAeSw2DhrCLZI"
+      },
+      {
+       "title": "Leica Summicron-M 35mm f/2 ASPH Lens 11879 Boxed MINT- Black M",
+       "price": 2678.86,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/y9oAAeSwj8NqhDdg/s-l1600.jpg",
@@ -3284,14 +3260,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/mxsAAeSwF5dq9eva/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/840121665394?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=itemc39b274772:g:mxsAAeSwF5dq9eva"
-      },
-      {
-       "title": "Leica Leitz Summicron-M 35mm F/2 ASPH Lens for Leica M 759478",
-       "price": 2770.71,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/wqoAAeSwrGZrCN9i/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/307303858075?_skw=Leica+Summicron-M+35mm+f%2F2+ASPH+-hood+-cap+-finder&hash=item478cbcbf9b:g:wqoAAeSwrGZrCN9i"
       }
      ]
     },
@@ -3302,9 +3270,9 @@
      "subcategory": "m-mount",
      "focal_length_min": 35,
      "median": 1514.5,
-     "mean": 1406.22,
-     "min": 932.73,
-     "max": 1845.05,
+     "mean": 1407.41,
+     "min": 935.92,
+     "max": 1851.36,
      "q1": 1125.0,
      "q3": 1596.5,
      "count": 8,
@@ -3448,11 +3416,11 @@
      "subcategory": "m-mount",
      "focal_length_min": 50,
      "median": 869.5,
-     "mean": 871.58,
+     "mean": 871.68,
      "min": 514.99,
      "max": 1249.99,
      "q1": 689.56,
-     "q3": 1077.81,
+     "q3": 1072.52,
      "count": 44,
      "count_filtered": 44,
      "samples": [
@@ -3504,23 +3472,15 @@
      "name_en": "Leica Summicron-M 50mm f/2",
      "subcategory": "m-mount",
      "focal_length_min": 50,
-     "median": 1682.0,
-     "mean": 1725.28,
-     "min": 1204.78,
+     "median": 1683.49,
+     "mean": 1734.59,
+     "min": 1208.9,
      "max": 2541.01,
-     "q1": 1437.3,
-     "q3": 1957.26,
-     "count": 167,
-     "count_filtered": 167,
+     "q1": 1444.49,
+     "q3": 1960.1,
+     "count": 168,
+     "count_filtered": 168,
      "samples": [
-      {
-       "title": "[MINT]Leica Summicron M 50mm F/2 E39 Black Lens #6633",
-       "price": 1660.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/RW0AAeSwAY9qcce2/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/298558543536?_skw=Leica+Summicron-M+50mm+f%2F2+-hood+-cap&hash=item458379d6b0:g:RW0AAeSwAY9qcce2"
-      },
       {
        "title": "Leica Summicron-M 50mm F2 Collapsible Leica M Mount Lens from Japan D1122",
        "price": 1669.2,
@@ -3552,6 +3512,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/2tYAAeSwIyhpjaL-/s-l960.jpg",
        "url": "https://www.ebay.com/itm/298025182633?_skw=Leica+Summicron-M+50mm+f%2F2+-hood+-cap&hash=item4563af65a9:g:2tYAAeSwIyhpjaL-"
+      },
+      {
+       "title": "\"OPTIC MINT\"Leica Summicron-M 50mm f/2 E39 for M Mount \"MADE in GEMANY\"#6351",
+       "price": 1730.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/FBMAAeSwFthq~up~/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/206712806018?_skw=Leica+Summicron-M+50mm+f%2F2+-hood+-cap&hash=item30210b1a82:g:FBMAAeSwFthq~up~"
       }
      ]
     },
@@ -3593,8 +3561,8 @@
      "name_en": "Leica Summilux-M 50mm f/1.4 ASPH",
      "subcategory": "m-mount",
      "focal_length_min": 50,
-     "median": 3299.49,
-     "mean": 3396.95,
+     "median": 3349.99,
+     "mean": 3398.08,
      "min": 2689.0,
      "max": 4199.99,
      "q1": 2999.99,
@@ -3603,28 +3571,28 @@
      "count_filtered": 43,
      "samples": [
       {
-       "title": "Leica Summilux-M 50mm F1.4 ASPH Silver Chrome M Mount Prime Lens Camera M1009",
-       "price": 3239.82,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/L0MAAeSwb7lqyN4P/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/940000753618?_skw=Leica+Summilux-M+50mm+f%2F1.4+ASPH+-hood+-cap&hash=itemdadc6937d2:g:L0MAAeSwb7lqyN4P"
-      },
-      {
        "title": "Leica Summilux-M 50mm F1.4 ASPH 6-Bit Silver",
-       "price": 3258.61,
+       "price": 3269.76,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/uEIAAeSwX3Fq8UDI/s-l960.jpg",
        "url": "https://www.ebay.com/itm/800894969282?_skw=Leica+Summilux-M+50mm+f%2F1.4+ASPH+-hood+-cap&hash=itemba790f65c2:g:uEIAAeSwX3Fq8UDI"
       },
       {
-       "title": "6bit [UNUSED in Box] Leica Summilux-M 50mm f/1.4 ASPH. 11891 MF Lens From Japan",
-       "price": 3299.49,
+       "title": "SN777 [Top MINT in Box] Leica Summilux M 50mm f/1.4 ASPH. Black 6bit 11891 JAPAN",
+       "price": 3299.99,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/TdcAAeSw6QhqWkVJ/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/860182103409?_skw=Leica+Summilux-M+50mm+f%2F1.4+ASPH+-hood+-cap&hash=itemc846d94571:g:TdcAAeSw6QhqWkVJ"
+       "image": "https://i.ebayimg.com/images/g/ZmYAAeSwgvZrJfE4/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/168936750784?_skw=Leica+Summilux-M+50mm+f%2F1.4+ASPH+-hood+-cap&hash=item27556a3ec0:g:ZmYAAeSwgvZrJfE4"
+      },
+      {
+       "title": "Leica SUMMILUX-M 50mm F1.4 ASPH 6-Bit",
+       "price": 3357.66,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/MUwAAeSwYIxrHxsj/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/198866465427?_skw=Leica+Summilux-M+50mm+f%2F1.4+ASPH+-hood+-cap&hash=item2e4d5d7293:g:MUwAAeSwYIxrHxsj"
       },
       {
        "title": "🟢TOP MINT🟢 Leica Summilux-M 50mm f/1.4 ASPH. E46 6Bit 11891 Black from Japan",
@@ -3667,17 +3635,17 @@
      "subcategory": "m-mount",
      "focal_length_min": 50,
      "median": 5799.99,
-     "mean": 6372.6,
-     "min": 5359.67,
-     "max": 8426.14,
-     "q1": 5633.33,
+     "mean": 6395.47,
+     "min": 5388.81,
+     "max": 8471.96,
+     "q1": 5687.14,
      "q3": 7200.0,
      "count": 7,
      "count_filtered": 7,
      "samples": [
       {
        "title": "Leica Leitz Noctilux-M 50mm f/1.0 E60 Lens, Ver. 4 IV Canada, Black F1 M",
-       "price": 5633.33,
+       "price": 5687.14,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/Sf0AAOSwZ-lkJOls/s-l1200.jpg",
@@ -3685,7 +3653,7 @@
       },
       {
        "title": "Leica Noctilux-M 1/50 E60 Leica M Lens 50mm f/1 Lens",
-       "price": 5748.97,
+       "price": 5780.24,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/pTYAAeSwlDZqZMTN/s-l1600.jpg",
@@ -3728,23 +3696,15 @@
      "rarity_sort": 20,
      "rarity_price_hint": "7,500–10,500+",
      "rarity_note": "상징성이 높아 상태와 풀세트 여부에 따라 편차가 큽니다.",
-     "median": 8654.7,
-     "mean": 8739.15,
+     "median": 8936.85,
+     "mean": 8811.08,
      "min": 7089.0,
-     "max": 10752.79,
-     "q1": 7670.0,
-     "q3": 9565.08,
-     "count": 11,
-     "count_filtered": 11,
+     "max": 10789.58,
+     "q1": 7734.5,
+     "q3": 9597.81,
+     "count": 12,
+     "count_filtered": 12,
      "samples": [
-      {
-       "title": "Leica Noctilux-M 50mm/F0.95 ASPH 11602 Black Lens Germany #11858",
-       "price": 7799.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/OcYAAeSwxYdp8xjr/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/198320545465?_skw=Leica+Noctilux-M+50mm+f%2F0.95+ASPH+-hood+-cap&hash=item2e2cd35eb9:g:OcYAAeSwxYdp8xjr"
-      },
       {
        "title": "Leica Noctilux-M 50mm f/0.95 ASPH. Lens Black MFR #11602 in MINT condition",
        "price": 8055.43,
@@ -3771,11 +3731,19 @@
       },
       {
        "title": "Leica Noctilux-M F0.95/50mm ASPH Used",
-       "price": 9565.08,
+       "price": 9597.81,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/RqEAAeSwFCJq8UAg/s-l960.jpg",
        "url": "https://www.ebay.com/itm/840109235332?_skw=Leica+Noctilux-M+50mm+f%2F0.95+ASPH+-hood+-cap&hash=itemc39a699c84:g:RqEAAeSwFCJq8UAg"
+      },
+      {
+       "title": "Leica Noctilux M F0.95 50mm ASPH Used",
+       "price": 9597.81,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/opAAAeSwtIRq8UBX/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/198782422646?_skw=Leica+Noctilux-M+50mm+f%2F0.95+ASPH+-hood+-cap&hash=item2e485b0e76:g:opAAAeSwtIRq8UBX"
       }
      ]
     },
@@ -3786,29 +3754,29 @@
      "subcategory": "m-mount",
      "focal_length_min": 50,
      "median": 6531.83,
-     "mean": 6612.76,
-     "min": 5316.9,
+     "mean": 6597.07,
+     "min": 5345.81,
      "max": 8674.32,
-     "q1": 5774.0,
-     "q3": 7015.6,
+     "q1": 5724.94,
+     "q3": 6986.88,
      "count": 21,
      "count_filtered": 21,
      "samples": [
       {
-       "title": "Leica APO-SUMMICRON-M 50mm f/2 ASPH 11141",
-       "price": 6396.92,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/vhcAAeSwJG5q8UCB/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/840109237871?_skw=Leica+APO-Summicron-M+50mm+f%2F2+ASPH+-hood+-cap&hash=itemc39a69a66f:g:vhcAAeSwJG5q8UCB"
-      },
-      {
        "title": "*MINT* Leica APO Summicron-M 50mm f/2 ASPH. E39 Lens, 11141 Black, Boxed",
-       "price": 6399.77,
+       "price": 6460.9,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/R7YAAeSwMedoum5R/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/177882633347?_skw=Leica+APO-Summicron-M+50mm+f%2F2+ASPH+-hood+-cap&hash=item296aa19483:g:R7YAAeSwMedoum5R"
+      },
+      {
+       "title": "Leica APO-SUMMICRON-M 50mm f/2 ASPH 11141",
+       "price": 6418.8,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/vhcAAeSwJG5q8UCB/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/840109237871?_skw=Leica+APO-Summicron-M+50mm+f%2F2+ASPH+-hood+-cap&hash=itemc39a69a66f:g:vhcAAeSwJG5q8UCB"
       },
       {
        "title": "Leica APO Summicron M 50mm F/2 ASPH. Black Anodized Lens 11141 from Japan N1028",
@@ -3843,8 +3811,8 @@
      "subcategory": "m-mount",
      "focal_length_min": 90,
      "median": 3015.1,
-     "mean": 3108.0,
-     "min": 2238.79,
+     "mean": 3113.36,
+     "min": 2249.99,
      "max": 4300.0,
      "q1": 2556.0,
      "q3": 3518.7,
@@ -3853,7 +3821,7 @@
      "samples": [
       {
        "title": "Leica APO Summicron-M 90mm f/2 F2 ASPH E55 Black Lens 11884 M Mount",
-       "price": 3078.53,
+       "price": 3107.94,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/r7AAAeSwOgVqPicu/s-l1600.jpg",
@@ -3900,11 +3868,11 @@
      "subcategory": "m-mount",
      "focal_length_min": 90,
      "median": 899.99,
-     "mean": 894.53,
+     "mean": 889.6,
      "min": 549.98,
-     "max": 1197.49,
-     "q1": 758.56,
-     "q3": 1067.02,
+     "max": 1186.55,
+     "q1": 755.0,
+     "q3": 1048.74,
      "count": 61,
      "count_filtered": 61,
      "samples": [
@@ -3956,14 +3924,14 @@
      "name_en": "Leica Tele-Elmarit-M 90mm f/2.8",
      "subcategory": "m-mount",
      "focal_length_min": 90,
-     "median": 749.8,
-     "mean": 706.4,
+     "median": 750.85,
+     "mean": 724.18,
      "min": 499.99,
-     "max": 959.0,
+     "max": 1059.0,
      "q1": 645.54,
-     "q3": 799.96,
+     "q3": 822.99,
      "count": 22,
-     "count_filtered": 19,
+     "count_filtered": 20,
      "samples": [
       {
        "title": "Leica Tele-Elmarit-M 90mm F2.8 Late Version Telephoto Lens M from Japan D1023",
@@ -3972,6 +3940,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/o3sAAeSwHMBq2w~m/s-l960.jpg",
        "url": "https://www.ebay.com/itm/287670105074?_skw=Leica+Tele-Elmarit-M+90mm+f%2F2.8+-hood+-cap&hash=item42fa7973f2:g:o3sAAeSwHMBq2w~m"
+      },
+      {
+       "title": "Leica Tele-Elmarit M 90mm F2.8 Early Version Black",
+       "price": 751.89,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/JigAAeSwR~lrFI3p/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/198847633538?_skw=Leica+Tele-Elmarit-M+90mm+f%2F2.8+-hood+-cap&hash=item2e4c3e1882:g:JigAAeSwR~lrFI3p"
       },
       {
        "title": "70th Anniversary Model Leica TELE ELMARIT M 90mm F2.8",
@@ -3996,14 +3972,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/XKIAAeSwgEdoYped/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/396805279719?_skw=Leica+Tele-Elmarit-M+90mm+f%2F2.8+-hood+-cap&hash=item5c63700fe7:g:XKIAAeSwgEdoYped"
-      },
-      {
-       "title": "[Top MINT] Leica Tele Elmarit M 90mm f/2.8 Lens Germany 2nd II Leitz From JAPAN",
-       "price": 769.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/~B0AAeSw7GhrISfR/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/158200271292?_skw=Leica+Tele-Elmarit-M+90mm+f%2F2.8+-hood+-cap&hash=item24d57891bc:g:~B0AAeSw7GhrISfR"
       }
      ]
     },
@@ -4014,7 +3982,7 @@
      "subcategory": "r-system",
      "focal_length_min": 28,
      "median": 739.0,
-     "mean": 691.74,
+     "mean": 691.88,
      "min": 477.6,
      "max": 855.96,
      "q1": 534.74,
@@ -4032,7 +4000,7 @@
       },
       {
        "title": "Leica LEITZ WETZLAR ELMARIT-R 28mm f/2.8",
-       "price": 672.98,
+       "price": 675.28,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/WDEAAeSwjh5qhhRF/s-l1200.jpg",
@@ -4070,18 +4038,26 @@
      "name_en": "Leica Summicron-R 35mm f/2",
      "subcategory": "r-system",
      "focal_length_min": 35,
-     "median": 1329.0,
-     "mean": 1342.7,
+     "median": 1300.05,
+     "mean": 1307.16,
      "min": 799.99,
-     "max": 1962.54,
-     "q1": 1054.87,
-     "q3": 1642.56,
-     "count": 27,
-     "count_filtered": 27,
+     "max": 1973.22,
+     "q1": 1060.6,
+     "q3": 1615.2,
+     "count": 26,
+     "count_filtered": 26,
      "samples": [
       {
+       "title": "Leica Summicron-R 35mm F2 3-Cam Leitz Wetzlar MF Lens R Mount from Japan Clean",
+       "price": 1230.08,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/9k8AAeSwjpdrJdvf/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/860245809649?_skw=Leica+Summicron-R+35mm+f%2F2+-hood+-cap&hash=itemc84aa559f1:g:9k8AAeSwjpdrJdvf"
+      },
+      {
        "title": "Leica Leitz Summicron-R 35mm f/2 F2 Lens 3 Cam for Leica R SLR Camera",
-       "price": 1290.17,
+       "price": 1302.5,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/jAsAAOSwT7VkZxMy/s-l1600.jpg",
@@ -4089,7 +4065,7 @@
       },
       {
        "title": "Leica Summicron-R 35mm F2 E55 11115",
-       "price": 1290.59,
+       "price": 1297.6,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/EtQAAOSwrJlg6BTl/s-l1600.jpg",
@@ -4105,19 +4081,11 @@
       },
       {
        "title": "Leica Summicron-R 35mm F2 11227",
-       "price": 1343.92,
+       "price": 1351.22,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/IggAAOSw6nRheTGu/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/165179558812?_skw=Leica+Summicron-R+35mm+f%2F2+-hood+-cap&hash=item2675780b9c:g:IggAAOSw6nRheTGu"
-      },
-      {
-       "title": "Leica Summicron R 35mm F2 3CAM Lens e15492",
-       "price": 1351.89,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/QzAAAeSwoB5rHLHe/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/960301431153?_skw=Leica+Summicron-R+35mm+f%2F2+-hood+-cap&hash=itemdf966cf971:g:QzAAAeSwoB5rHLHe"
       }
      ]
     },
@@ -4127,18 +4095,26 @@
      "name_en": "Leica Summicron-R 50mm f/2",
      "subcategory": "r-system",
      "focal_length_min": 50,
-     "median": 535.61,
-     "mean": 566.91,
+     "median": 526.44,
+     "mean": 564.19,
      "min": 319.99,
-     "max": 905.54,
-     "q1": 454.25,
-     "q3": 665.31,
-     "count": 121,
-     "count_filtered": 120,
+     "max": 910.47,
+     "q1": 455.49,
+     "q3": 658.75,
+     "count": 120,
+     "count_filtered": 119,
      "samples": [
       {
+       "title": "[Exc+5] Leica Summicron R 50mm f/2 R Only E55 Standard Lens From JAPAN",
+       "price": 524.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/e5cAAeSwZl5qXYSw/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/407084977241?_skw=Leica+Summicron-R+50mm+f%2F2+-hood+-cap&hash=item5ec827cc59:g:e5cAAeSwZl5qXYSw"
+      },
+      {
        "title": "Objectif Leica Leitz Wetzlar Summicron R 50 mm f2 lens",
-       "price": 535.43,
+       "price": 538.34,
        "currency": "USD",
        "condition": "Occasion",
        "image": "https://i.ebayimg.com/images/g/VOIAAeSwyUNouaN~/s-l1600.jpg",
@@ -4146,7 +4122,7 @@
       },
       {
        "title": "Leica Summicron -R 50mm f2 near mint, boxed, serviced",
-       "price": 535.79,
+       "price": 537.14,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/VUkAAeSwhCJq~u7I/s-l1600.jpg",
@@ -4167,14 +4143,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/Ff0AAOSwer9nLnQr/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/336627822642?_skw=Leica+Summicron-R+50mm+f%2F2+-hood+-cap&hash=item4e6094f032:g:Ff0AAOSwer9nLnQr"
-      },
-      {
-       "title": "EX+++ Leica Leitz Summicron-R 50mm f2 Prime 3-Cams Warranty",
-       "price": 548.91,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/9LEAAeSwpvhqum5J/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/267797960886?_skw=Leica+Summicron-R+50mm+f%2F2+-hood+-cap&hash=item3e5a0098b6:g:9LEAAeSwpvhqum5J"
       }
      ]
     },
@@ -4184,12 +4152,12 @@
      "name_en": "Leica Summilux-R 50mm f/1.4",
      "subcategory": "r-system",
      "focal_length_min": 50,
-     "median": 1339.99,
-     "mean": 1246.24,
+     "median": 1239.99,
+     "mean": 1249.39,
      "min": 769.61,
      "max": 1691.1,
      "q1": 1074.58,
-     "q3": 1440.09,
+     "q3": 1484.99,
      "count": 27,
      "count_filtered": 27,
      "samples": [
@@ -4211,19 +4179,11 @@
       },
       {
        "title": "Schrill [Top Mint] Leica Summilux-R 50mm f/1.4 E55 R Only Cam Lens from Japan",
-       "price": 1339.99,
+       "price": 1239.99,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/K84AAeSwvB9otrlZ/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/880197554062?_skw=Leica+Summilux-R+50mm+f%2F1.4+-hood+-cap&hash=itemccefdccf8e:g:K84AAeSwvB9otrlZ"
-      },
-      {
-       "title": "[Top MINT+++] Leica Summilux-R 50mm f/1.4 R Only E55 Lens Germany From JAPAN",
-       "price": 1349.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/TcsAAeSwcVFrITFG/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/158157472564?_skw=Leica+Summilux-R+50mm+f%2F1.4+-hood+-cap&hash=item24d2eb8334:g:TcsAAeSwcVFrITFG"
       },
       {
        "title": "Leica Summilux-R 50mm/F1.4 E55 Ver.II V2 Lens Yr.1986 Germany #12205",
@@ -4232,6 +4192,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/KsAAAeSwPnxrES0W/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/206743581735?_skw=Leica+Summilux-R+50mm+f%2F1.4+-hood+-cap&hash=item3022e0b427:g:KsAAAeSwPnxrES0W"
+      },
+      {
+       "title": "[Near MINT] Leica Leitz Wetzlat Summilux-R 50mm f1.4 Lens 3cam 11776 From JAPAN",
+       "price": 1389.98,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/l~sAAeSw44Jp-ow8/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/377164794040?_skw=Leica+Summilux-R+50mm+f%2F1.4+-hood+-cap&hash=item57d0c608b8:g:l~sAAeSw44Jp-ow8"
       }
      ]
     },
@@ -4241,23 +4209,15 @@
      "name_en": "Leica Macro-Elmarit-R 60mm f/2.8",
      "subcategory": "r-system",
      "focal_length_min": 60,
-     "median": 550.0,
-     "mean": 641.51,
+     "median": 573.3,
+     "mean": 636.93,
      "min": 444.99,
      "max": 969.0,
-     "q1": 499.99,
-     "q3": 819.99,
-     "count": 31,
-     "count_filtered": 31,
+     "q1": 499.49,
+     "q3": 809.99,
+     "count": 29,
+     "count_filtered": 29,
      "samples": [
-      {
-       "title": "Leica Macro-Elmarit-R 60mm F2.8 3-CAM Used",
-       "price": 544.56,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/vTUAAeSwQrZq8T~~/s-l960.jpg",
-       "url": "https://www.ebay.com/itm/800894959715?_skw=Leica+Macro-Elmarit-R+60mm+f%2F2.8+-hood+-cap&hash=itemba790f4063:g:vTUAAeSwQrZq8T~~"
-      },
       {
        "title": "[MINT] Leica Leitz Macro Elmarit R 60mm f/2.8 3 cam Lens E55 From JAPAN",
        "price": 549.99,
@@ -4275,8 +4235,16 @@
        "url": "https://www.ebay.com/itm/407418809899?_skw=Leica+Macro-Elmarit-R+60mm+f%2F2.8+-hood+-cap&hash=item5edc0dae2b:g:--cAAeSw6strF5H7"
       },
       {
+       "title": "Leica MACRO-ELMARIT-R 60mm F2.8 3-Cam",
+       "price": 573.3,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/j7kAAeSwKMZrGdaY/s-l1200.jpg",
+       "url": "https://www.ebay.com/itm/840207073171?_skw=Leica+Macro-Elmarit-R+60mm+f%2F2.8+-hood+-cap&hash=itemc3a03e7f93:g:j7kAAeSwKMZrGdaY"
+      },
+      {
        "title": "Leica LEITZ Macro-Elmarit-R 60mm F2.8 3-CAM Lens",
-       "price": 575.88,
+       "price": 577.84,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/FTUAAeSwWYFquBsp/s-l1200.jpg",
@@ -4299,7 +4267,7 @@
      "subcategory": "r-system",
      "focal_length_min": 90,
      "median": 419.45,
-     "mean": 438.44,
+     "mean": 438.51,
      "min": 299.99,
      "max": 672.92,
      "q1": 362.12,
@@ -4333,7 +4301,7 @@
       },
       {
        "title": "Leica ELMARIT-R 90mm f2.8 Made in Germany, Excellent Optics",
-       "price": 440.13,
+       "price": 441.63,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/HnAAAeSwkW1q~NLa/s-l1200.jpg",
@@ -4371,26 +4339,18 @@
      "name_en": "Leica Elmarit-R 135mm f/2.8",
      "subcategory": "r-system",
      "focal_length_min": 135,
-     "median": 393.12,
-     "mean": 397.97,
+     "median": 399.98,
+     "mean": 411.37,
      "min": 292.28,
-     "max": 569.99,
+     "max": 672.92,
      "q1": 350.24,
-     "q3": 454.48,
+     "q3": 486.48,
      "count": 41,
-     "count_filtered": 38,
+     "count_filtered": 39,
      "samples": [
       {
-       "title": "[MINT] Leica Elmarit R 135mm f/2.8 Lens 3 Cam Ver.2 type II E55 From JAPAN",
-       "price": 389.99,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/pLsAAeSwFFtq~WYr/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/198804639424?_skw=Leica+Elmarit-R+135mm+f%2F2.8+-hood+-cap&hash=item2e49ae0ec0:g:pLsAAeSwFFtq~WYr"
-      },
-      {
        "title": "Leica Elmarit R 135mm f/2.8 3 Cam Used",
-       "price": 396.24,
+       "price": 397.59,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/11oAAeSwY-Fq4tcU/s-l960.jpg",
@@ -4419,6 +4379,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/hzsAAeSwkwpo0Dq9/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/267411119859?_skw=Leica+Elmarit-R+135mm+f%2F2.8+-hood+-cap&hash=item3e42f1def3:g:hzsAAeSwkwpo0Dq9"
+      },
+      {
+       "title": "Leica Leitz Wetzlar Elmarit R 135mm f/2.8",
+       "price": 408.99,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/BRwAAOSwOu9hQnZS/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/175667906076?_skw=Leica+Elmarit-R+135mm+f%2F2.8+-hood+-cap&hash=item28e69f861c:g:BRwAAOSwOu9hQnZS"
       }
      ]
     },
@@ -4428,22 +4396,30 @@
      "name_en": "Leica Vario-Elmarit-SL 24-70mm f/2.8 ASPH",
      "subcategory": "sl-system",
      "focal_length_min": 24,
-     "median": 2610.99,
-     "mean": 2723.84,
-     "min": 2375.63,
+     "median": 2566.49,
+     "mean": 2697.98,
+     "min": 2410.66,
      "max": 3354.0,
-     "q1": 2494.8,
-     "q3": 2896.63,
-     "count": 6,
-     "count_filtered": 6,
+     "q1": 2479.8,
+     "q3": 2906.53,
+     "count": 7,
+     "count_filtered": 7,
      "samples": [
       {
        "title": "Leica Vario-Elmarit-SL 24-70mm F/2.8 ASPH. (11189) SL mount US Stock",
-       "price": 2494.8,
+       "price": 2479.8,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/mWsAAeSwvBFrBEob/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/801030616831?_skw=Leica+Vario-Elmarit-SL+24-70mm+f%2F2.8+ASPH+-hood+-cap&hash=itemba812536ff:g:mWsAAeSwvBFrBEob"
+       "url": "https://www.ebay.com/itm/801056252837?_skw=Leica+Vario-Elmarit-SL+24-70mm+f%2F2.8+ASPH+-hood+-cap&hash=itemba82ac63a5:g:mWsAAeSwvBFrBEob"
+      },
+      {
+       "title": "LEICA Vario-Elmarit-SL 24-70mm f/2.8 ASPH. Lens",
+       "price": 2503.78,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/khAAAeSwF45rIG4J/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/801043184844?_skw=Leica+Vario-Elmarit-SL+24-70mm+f%2F2.8+ASPH+-hood+-cap&hash=itemba81e4fccc:g:khAAAeSwF45rIG4J"
       },
       {
        "title": "Leica Vario-Elmarit-SL 24-70mm f/2.8 ASPH Lens 589888",
@@ -4455,7 +4431,7 @@
       },
       {
        "title": "Leica Vario-Elmarit-SL 24-70mm f/2.8 ASPH. Lens",
-       "price": 2655.49,
+       "price": 2664.57,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/4hcAAeSw-Fxqt9Tj/s-l1200.jpg",
@@ -4463,19 +4439,11 @@
       },
       {
        "title": "Leica Vario-Elmarit-SL 24-70mm f/2.8 ASPH Lens",
-       "price": 2896.63,
+       "price": 2906.53,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/TXUAAeSwD~1qharF/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/188548657270?_skw=Leica+Vario-Elmarit-SL+24-70mm+f%2F2.8+ASPH+-hood+-cap&hash=item2be6603076:g:TXUAAeSwD~1qharF"
-      },
-      {
-       "title": "Open Box Mint Leica Vario-Elmarit-SL 24-70mm f2.8 ASPH. Lens (MFR # 11189) 36129",
-       "price": 3354.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/3P4AAeSwCTtq6lu3/s-l500.jpg",
-       "url": "https://www.ebay.com/itm/147665013413?_skw=Leica+Vario-Elmarit-SL+24-70mm+f%2F2.8+ASPH+-hood+-cap&hash=item2261854aa5:g:3P4AAeSwCTtq6lu3"
       }
      ]
     },
@@ -4485,18 +4453,18 @@
      "name_en": "Leica Vario-Elmarit-SL 24-90mm f/2.8-4 ASPH",
      "subcategory": "sl-system",
      "focal_length_min": 24,
-     "median": 3423.47,
-     "mean": 3423.47,
-     "min": 3423.47,
-     "max": 3423.47,
-     "q1": 3423.47,
-     "q3": 3423.47,
+     "median": 3433.42,
+     "mean": 3433.42,
+     "min": 3433.42,
+     "max": 3433.42,
+     "q1": 3433.42,
+     "q3": 3433.42,
      "count": 1,
      "count_filtered": 1,
      "samples": [
       {
        "title": "LEICA VARIO-ELMARIT-SL 24-90MM F2.8-4 ASPH 11176 L LENS +BOX +SHADE +CAPS MINT!",
-       "price": 3423.47,
+       "price": 3433.42,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/anQAAeSwyndrCj14/s-l1600.jpg",
@@ -4535,15 +4503,23 @@
      "name_en": "Leica APO-Summicron-SL 35mm f/2 ASPH",
      "subcategory": "sl-system",
      "focal_length_min": 35,
-     "median": 3199.49,
-     "mean": 3199.49,
-     "min": 3199.0,
+     "median": 3199.0,
+     "mean": 3099.33,
+     "min": 2899.0,
      "max": 3199.99,
-     "q1": 3199.0,
+     "q1": 2899.0,
      "q3": 3199.99,
-     "count": 2,
-     "count_filtered": 2,
+     "count": 3,
+     "count_filtered": 3,
      "samples": [
+      {
+       "title": "Leica APO-Summicron-SL 35mm F/2 ASPH. Lens 11184 *EX+*",
+       "price": 2899.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/17IAAeSwPLxrJOB5/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/128257682232?_skw=Leica+APO-Summicron-SL+35mm+f%2F2+ASPH+-hood+-cap&hash=item1ddcc0eb38:g:17IAAeSwPLxrJOB5"
+      },
       {
        "title": "Leica APO-Summicron-SL 35mm F/2 ASPH. Lens 11184 *MINT in Box*",
        "price": 3199.0,
@@ -4569,13 +4545,13 @@
      "subcategory": "sl-system",
      "focal_length_min": 50,
      "median": 2999.99,
-     "mean": 3267.97,
+     "mean": 3383.02,
      "min": 2649.0,
-     "max": 4049.41,
+     "max": 4073.33,
      "q1": 2959.0,
-     "q3": 3950.4,
-     "count": 6,
-     "count_filtered": 6,
+     "q3": 4049.41,
+     "count": 7,
+     "count_filtered": 7,
      "samples": [
       {
        "title": "Leica APO-Summicron-SL 50mm F/2 ASPH. Lens 11185 *MINT in Box*",
@@ -4610,12 +4586,12 @@
        "url": "https://www.ebay.com/itm/287711600373?_skw=Leica+APO-Summicron-SL+50mm+f%2F2+ASPH+-hood+-cap&hash=item42fcf29ef5:g:5QYAAeSw8nxq7xe-"
       },
       {
-       "title": "Leica APO-Summicron-SL 50mm f/2 ASPH Lens #11185 USA Seller",
-       "price": 2999.99,
+       "title": "Leica APO-Summicron-SL 50mm F2 ASPH 11185 L Mount AF Lens from Japan D1218",
+       "price": 4073.33,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/d0sAAeSwhVFqRYMy/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/178273618932?_skw=Leica+APO-Summicron-SL+50mm+f%2F2+ASPH+-hood+-cap&hash=item2981ef8bf4:g:d0sAAeSwhVFqRYMy"
+       "image": "https://i.ebayimg.com/images/g/mq0AAeSwe9ZrJN~b/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/940177502274?_skw=Leica+APO-Summicron-SL+50mm+f%2F2+ASPH+-hood+-cap&hash=itemdae6f23042:g:mq0AAeSwe9ZrJN~b"
       }
      ]
     },
@@ -4700,22 +4676,22 @@
      "name_ko": "Leica Visoflex 2",
      "name_en": "Leica Visoflex 2",
      "subcategory": "finders",
-     "median": 829.21,
-     "mean": 826.19,
+     "median": 802.0,
+     "mean": 808.38,
      "min": 709.0,
-     "max": 987.85,
-     "q1": 740.0,
-     "q3": 899.99,
-     "count": 11,
-     "count_filtered": 11,
+     "max": 899.99,
+     "q1": 749.55,
+     "q3": 866.6,
+     "count": 12,
+     "count_filtered": 12,
      "samples": [
       {
-       "title": "LEICA VISOFLEX 2 Electronic Viewfinder for M10 M10R M10P  M11 M11P  T  TL  TL2",
-       "price": 750.0,
+       "title": "【Mint Box】 Leica Visoflex 2 Electronic Viewfinder 24028 for M11 M10-R",
+       "price": 784.0,
        "currency": "USD",
        "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/aUMAAeSwNRJqmsHU/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/128061559225?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=item1dd11051b9:g:aUMAAeSwNRJqmsHU"
+       "image": "https://i.ebayimg.com/images/g/b-0AAeSwEclpCbaz/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/205825488698?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=item2fec27b73a:g:b-0AAeSwEclpCbaz"
       },
       {
        "title": "LEICA VISOFLEX 2 Electronic Viewfinder for M10 M10R M10P  M11 M11P  T  TL  TL2",
@@ -4726,8 +4702,16 @@
        "url": "https://www.ebay.com/itm/128027862668?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=item1dcf0e268c:g:KlMAAeSwyV5pfcnz"
       },
       {
+       "title": "Leica Visoflex 2 Electronic Viewfinder -Near Mint- #166",
+       "price": 805.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/4j4AAeSwcj1rJP2g/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/820496161442?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=itembf0961daa2:g:4j4AAeSwcj1rJP2g"
+      },
+      {
        "title": "LEICA VISOFLEX 2 Electronic Viewfinder for M10 M10R M10P M11 M11P T TL TL2",
-       "price": 829.21,
+       "price": 831.29,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/-0EAAeSwHn1qgFKF/s-l1600.jpg",
@@ -4740,14 +4724,6 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/peQAAeSw3tlpe0gJ/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/127652588051?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=item1db8afea13:g:peQAAeSw3tlpe0gJ"
-      },
-      {
-       "title": "【Mint Box】 Leica Visoflex 2 Electronic Viewfinder 24028 for M11 M10-R",
-       "price": 884.0,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/b-0AAeSwEclpCbaz/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/205825488698?_skw=Leica+Visoflex+2+electronic+viewfinder+-Panasonic+-Olympus&hash=item2fec27b73a:g:b-0AAeSwEclpCbaz"
       }
      ]
     },
@@ -4756,14 +4732,14 @@
      "name_ko": "Leica EVF 2",
      "name_en": "Leica EVF 2",
      "subcategory": "finders",
-     "median": 334.25,
-     "mean": 330.26,
+     "median": 334.81,
+     "mean": 328.97,
      "min": 220.0,
      "max": 424.99,
-     "q1": 299.99,
+     "q1": 291.93,
      "q3": 360.0,
-     "count": 22,
-     "count_filtered": 22,
+     "count": 24,
+     "count_filtered": 24,
      "samples": [
       {
        "title": "[TOP MINT w/ BOX] Leica EVF2 Electronic Viewfinder 18753 M For X2 X From JAPAN",
@@ -4775,7 +4751,7 @@
       },
       {
        "title": "Leica Viewfinder EVF2",
-       "price": 331.5,
+       "price": 332.63,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/no8AAeSwuRxrCa3O/s-l1200.jpg",
@@ -4790,20 +4766,20 @@
        "url": "https://www.ebay.com/itm/377599965701?_skw=Leica+EVF+2+electronic+viewfinder&hash=item57eab63a05:g:NcUAAeSw~Dxq3~rM"
       },
       {
+       "title": "Leica EVF2 Electronic Viewfinder 18753 for X2/X Vario/M-series Cameras #158",
+       "price": 339.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/0JgAAeSwASZrJP2O/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/377744026092?_skw=Leica+EVF+2+electronic+viewfinder&hash=item57f34c69ec:g:0JgAAeSwASZrJP2O"
+      },
+      {
        "title": "Tested[MINT] Leica EVF2 Electronic Viewfinder 18753 For Leica X2 X Vario M JAPAN",
        "price": 352.48,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/AL4AAeSwjq1ow46N/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/236322208069?_skw=Leica+EVF+2+electronic+viewfinder&hash=item3705e6b945:g:AL4AAeSwjq1ow46N"
-      },
-      {
-       "title": "Leica EVF2 Viewfinder for X2 18753 with Box Good Condition",
-       "price": 353.35,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/BkQAAeSwYoJrCbHu/s-l1200.jpg",
-       "url": "https://www.ebay.com/itm/840005746165?_skw=Leica+EVF+2+electronic+viewfinder&hash=itemc3943e7df5:g:BkQAAeSwYoJrCbHu"
       }
      ]
     },
@@ -4812,18 +4788,18 @@
      "name_ko": "Leica Universal Wide-Angle Viewfinder",
      "name_en": "Leica Universal Wide-Angle Viewfinder",
      "subcategory": "finders",
-     "median": 931.57,
-     "mean": 931.57,
-     "min": 928.15,
+     "median": 933.15,
+     "mean": 933.15,
+     "min": 931.32,
      "max": 934.98,
-     "q1": 928.15,
+     "q1": 931.32,
      "q3": 934.98,
      "count": 2,
      "count_filtered": 2,
      "samples": [
       {
        "title": "Leica Universal Wide Angle Viewfinder 12011",
-       "price": 928.15,
+       "price": 931.32,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/ebsAAeSwSI1rDfX0/s-l1200.jpg",
@@ -4844,26 +4820,18 @@
      "name_ko": "Leica Winder M",
      "name_en": "Leica Winder M",
      "subcategory": "grips-winders",
-     "median": 245.0,
-     "mean": 301.36,
+     "median": 245.83,
+     "mean": 307.5,
      "min": 172.12,
      "max": 518.24,
-     "q1": 199.0,
+     "q1": 207.47,
      "q3": 434.98,
-     "count": 19,
-     "count_filtered": 19,
+     "count": 18,
+     "count_filtered": 18,
      "samples": [
       {
-       "title": "Leica Winder M for Leica MD-2 / M4-2 / M4-P / M6 boxed 14403",
-       "price": 212.25,
-       "currency": "USD",
-       "condition": "Gebraucht",
-       "image": "https://i.ebayimg.com/images/g/F-sAAeSw5RdrEmUl/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/267863069693?_skw=Leica+Winder+M&hash=item3e5de213fd:g:F-sAAeSw5RdrEmUl"
-      },
-      {
        "title": "Leica Winder M4-2 (for Leica M4-2) Photo Jeschner For Sale",
-       "price": 233.57,
+       "price": 234.85,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/d0IAAOSwKn5k1faL/s-l1600.jpg",
@@ -4879,7 +4847,7 @@
       },
       {
        "title": "Accessoire Leica Leitz 14400. Leica Winder M4-2. Avec boite d'origine.",
-       "price": 245.31,
+       "price": 246.66,
        "currency": "USD",
        "condition": "Occasion",
        "image": "https://i.ebayimg.com/images/g/1uQAAOSwVI1hcYDW/s-l1600.jpg",
@@ -4892,6 +4860,14 @@
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/MtkAAeSwK3prDEie/s-l1600.jpg",
        "url": "https://www.ebay.com/itm/840176156237?_skw=Leica+Winder+M&hash=itemc39e66be4d:g:MtkAAeSwK3prDEie"
+      },
+      {
+       "title": "Leica 14408 / Leica Motor M - Winder - Motor Winder - Trigger",
+       "price": 396.41,
+       "currency": "USD",
+       "condition": "Gebraucht",
+       "image": "https://i.ebayimg.com/images/g/zPgAAeSwrJZrFrvJ/s-l960.jpg",
+       "url": "https://www.ebay.com/itm/407417372057?_skw=Leica+Winder+M&hash=item5edbf7bd99:g:zPgAAeSwrJZrFrvJ"
       }
      ]
     },
@@ -4900,12 +4876,12 @@
      "name_ko": "Leica Leicavit M",
      "name_en": "Leica Leicavit M",
      "subcategory": "grips-winders",
-     "median": 1336.12,
-     "mean": 1330.6,
+     "median": 1339.74,
+     "mean": 1333.51,
      "min": 965.0,
      "max": 1775.0,
-     "q1": 1151.72,
-     "q3": 1433.88,
+     "q1": 1157.27,
+     "q3": 1437.79,
      "count": 20,
      "count_filtered": 20,
      "samples": [
@@ -4935,7 +4911,7 @@
       },
       {
        "title": "LEICA LEICAVIT-M SILVER 14008 #5053",
-       "price": 1386.58,
+       "price": 1394.12,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/b6UAAeSwYkpq-ESB/s-l1600.jpg",
@@ -4943,7 +4919,7 @@
       },
       {
        "title": "Leica 14009 - Leica Leicavit-M Black Paint Winder \"Fullset/Boxed\" - Original Box!",
-       "price": 1417.39,
+       "price": 1425.1,
        "currency": "USD",
        "condition": "Gebraucht",
        "image": "https://i.ebayimg.com/images/g/CcQAAeSwYmBq32Xf/s-l1200.jpg",
@@ -4956,18 +4932,18 @@
      "name_ko": "Leica M11 Handgrip",
      "name_en": "Leica M11 Handgrip",
      "subcategory": "grips-winders",
-     "median": 300.0,
-     "mean": 292.18,
+     "median": 299.99,
+     "mean": 290.11,
      "min": 199.0,
      "max": 349.99,
-     "q1": 248.62,
+     "q1": 249.91,
      "q3": 336.05,
-     "count": 9,
-     "count_filtered": 9,
+     "count": 8,
+     "count_filtered": 8,
      "samples": [
       {
        "title": "Original Leica Thumb Support Grip Rest 24015 Silver Fr M10 M10‑P M10‑R M11 M11‑P",
-       "price": 268.25,
+       "price": 270.82,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/WFUAAeSwV71quyR9/s-l1600.jpg",
@@ -4990,20 +4966,20 @@
        "url": "https://www.ebay.com/itm/327512402968?_skw=Leica+M11+handgrip&hash=item4c4142ac18:g:oOwAAeSwt3hrI5DV"
       },
       {
-       "title": "Original Leica #24030 M11 Thumb Support Grip Black Ex+",
-       "price": 311.3,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/YjUAAeSwunVqPRrI/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/960301536348?_skw=Leica+M11+handgrip&hash=itemdf966e945c:g:YjUAAeSwunVqPRrI"
-      },
-      {
        "title": "Carbon Fiber Handgrip Case for the Leica M11 Series",
        "price": 323.1,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/C-oAAeSwgRBqoUme/s-l1200.jpg",
        "url": "https://www.ebay.com/itm/237059259812?_skw=Leica+M11+handgrip&hash=item3731d53da4:g:C-oAAeSwgRBqoUme"
+      },
+      {
+       "title": "[Mint] Genuine Leica 24025 Handgrip Black for M11 from Japan #2036",
+       "price": 349.0,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/WcsAAeSwEu1qhl9B/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/137641536677?_skw=Leica+M11+handgrip&hash=item200c132ca5:g:WcsAAeSwEu1qhl9B"
       }
      ]
     },
@@ -5027,26 +5003,18 @@
      "name_ko": "Leica SF 60",
      "name_en": "Leica SF 60",
      "subcategory": "flash",
-     "median": 632.52,
-     "mean": 598.29,
-     "min": 344.89,
+     "median": 639.99,
+     "mean": 648.85,
+     "min": 553.31,
      "max": 752.87,
-     "q1": 528.47,
-     "q3": 679.55,
-     "count": 9,
-     "count_filtered": 9,
+     "q1": 576.55,
+     "q3": 680.64,
+     "count": 8,
+     "count_filtered": 7,
      "samples": [
       {
-       "title": "Leica SF 60 Camera Flash (Preowned)",
-       "price": 548.07,
-       "currency": "USD",
-       "condition": "Used",
-       "image": "https://i.ebayimg.com/images/g/GsYAAeSw2q9opXah/s-l1600.jpg",
-       "url": "https://www.ebay.com/itm/157257508128?_skw=Leica+SF+60+flash&hash=item249d472520:g:GsYAAeSw2q9opXah"
-      },
-      {
        "title": "LEICA SF60 14625  - Boxed and excellent condition",
-       "price": 598.3,
+       "price": 599.8,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/2NgAAeSwMzBrFUyf/s-l1600.jpg",
@@ -5054,7 +5022,7 @@
       },
       {
        "title": "Leica SF 60 Flash Unit",
-       "price": 632.52,
+       "price": 634.68,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/v8YAAeSwX0NquEW8/s-l1200.jpg",
@@ -5070,11 +5038,19 @@
       },
       {
        "title": "LEICA SF60 14625 Flash Black",
-       "price": 642.62,
+       "price": 644.81,
        "currency": "USD",
        "condition": "Used",
        "image": "https://i.ebayimg.com/images/g/u2MAAeSwHD5q8UBk/s-l960.jpg",
        "url": "https://www.ebay.com/itm/840109237078?_skw=Leica+SF+60+flash&hash=itemc39a69a356:g:u2MAAeSwHD5q8UBk"
+      },
+      {
+       "title": "Leica SF 60 Shoe Mount Flash GN60 Swivel Zoom AF Assist w/ Case Stand Diffuser",
+       "price": 716.47,
+       "currency": "USD",
+       "condition": "Used",
+       "image": "https://i.ebayimg.com/images/g/mBMAAeSwY89qYpfb/s-l1600.jpg",
+       "url": "https://www.ebay.com/itm/188687562832?_skw=Leica+SF+60+flash&hash=item2beea7b850:g:mBMAAeSwY89qYpfb"
       }
      ]
     }
